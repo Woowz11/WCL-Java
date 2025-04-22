@@ -4,7 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="27ecbd8b-1536-449b-a89f-4f1fe6be6072" name="Changes" comment="" />
+    <list default="true" id="27ecbd8b-1536-449b-a89f-4f1fe6be6072" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2d.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2d.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2f.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2f.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2i.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2i.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2l.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2l.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector3d.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector3d.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector3f.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector3f.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector3i.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector3i.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector3l.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector3l.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4d.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4d.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4f.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4f.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4i.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4i.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4l.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4l.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -14,6 +28,37 @@
     <projectState path="$PROJECT_DIR$">
       <ProjectState />
     </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="JCL" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="JCL" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="JCL" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="documentation" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -25,9 +70,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 7
-}</component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
   <component name="ProjectId" id="2w605OSJ8XCYeXN5G3i88AFWYZL" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -36,6 +81,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Gradle.JCL [:jcl.Test.main()].executor": "Run",
+    "Gradle.WCL-Java [:wcl.test.Test.main()].executor": "Run",
+    "Gradle.WCL-Java [javadoc].executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
@@ -48,7 +95,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Gradle.WCL-Java [javadoc]">
     <configuration name="Test" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="wcl.test.Test" />
       <module name="JCL.main" />
@@ -62,8 +109,31 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="WCL-Java [javadoc]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="javadoc" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.WCL-Java [javadoc]" />
         <item itemvalue="Application.Test" />
       </list>
     </recent_temporary>
@@ -85,7 +155,7 @@
       <option name="presentableId" value="Default" />
       <updated>1745346531940</updated>
       <workItem from="1745346532948" duration="826000" />
-      <workItem from="1745348625087" duration="4000" />
+      <workItem from="1745348625087" duration="1284000" />
     </task>
     <servers />
   </component>
