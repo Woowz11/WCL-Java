@@ -1,6 +1,6 @@
-package jcl;
+package wcl;
 
-/* Этот скрипт сгенерирован Woowzsite для JCL */
+/* Этот скрипт сгенерирован Woowzsite для WCL */
 
 /**
  * Класс содержащий в себе 2 переменных типа double
