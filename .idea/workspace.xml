@@ -5,7 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="27ecbd8b-1536-449b-a89f-4f1fe6be6072" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/index-all.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/index-all.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2d.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2d.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2f.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2f.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2i.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2i.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2l.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector2l.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3d.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3d.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3f.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3f.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3i.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3i.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3l.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector3l.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4d.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4d.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4f.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4f.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4i.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4i.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4l.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/docs/javadoc/wcl/Vector4l.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2d.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2d.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2f.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2f.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector2i.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector2i.java" afterDir="false" />
@@ -84,6 +98,7 @@
     "Gradle.WCL-Java [:wcl.test.Test.main()].executor": "Run",
     "Gradle.WCL-Java [javadoc].executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "W:/Other/WCL-Java",
@@ -92,6 +107,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "Errors",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -155,7 +171,7 @@
       <option name="presentableId" value="Default" />
       <updated>1745346531940</updated>
       <workItem from="1745346532948" duration="826000" />
-      <workItem from="1745348625087" duration="1284000" />
+      <workItem from="1745348625087" duration="2329000" />
     </task>
     <servers />
   </component>
