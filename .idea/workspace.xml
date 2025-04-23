@@ -18,6 +18,7 @@
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4f.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4f.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4i.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4i.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4l.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4l.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/WCL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/WCL.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/test/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/test/Test.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -71,33 +72,33 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="2w605OSJ8XCYeXN5G3i88AFWYZL" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.JCL [:jcl.Test.main()].executor": "Run",
-    "Gradle.WCL-Java [:wcl.test.Test.main()].executor": "Run",
-    "Gradle.WCL-Java [javadoc].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "W:/Other/WCL-Java",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "Errors",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.JCL [:jcl.Test.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.WCL-Java [:wcl.test.Test.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.WCL-Java [javadoc].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;W:/Other/WCL-Java&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;Errors&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Application.Test">
     <configuration name="Test" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="wcl.test.Test" />
@@ -158,7 +159,8 @@
       <option name="presentableId" value="Default" />
       <updated>1745346531940</updated>
       <workItem from="1745346532948" duration="826000" />
-      <workItem from="1745348625087" duration="5600000" />
+      <workItem from="1745348625087" duration="5707000" />
+      <workItem from="1745402524399" duration="2970000" />
     </task>
     <servers />
   </component>

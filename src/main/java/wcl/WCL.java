@@ -1,14 +1,22 @@
 package wcl;
 
 /* Этот скрипт сгенерирован Woowzsite для WCL */
+/* Для большей информации: https://github.com/Woowz11/WCL-Java */
 
 /**
- * Класс содержит сгенерированную и другую информацию об WCL
+ * Класс содержит сгенерированную и другую информацию об WCL 0
  */
 public class WCL {
 	private WCL(){}
 
 	/* Сгенерировано на сайте: https://woowz11.github.io/woowzsite/wcl-java */
+
+	/**
+	 * Версия WCL
+	 */
+	public static final int Version = 0;
+
+
 
 	/**
 	 * WCL содержит в себе комментарии для JavaDoc?
@@ -26,6 +34,10 @@ public class WCL {
 	 * Функции в WCL с маленькой буквы?<br>Если true: {@code Vector2f.set} иначе {@code Vector2f.Set}
 	 */
 	public static final boolean Lowercase = false;
+	/**
+	 * Классы содержат классы теги?<br>Если true: <code>public class Vector2f extends Vector2 {...</code> иначе <code>public class Vector2f {...</code>
+	 */
+	public static final boolean Tags = true;
 
 
 
@@ -58,5 +70,9 @@ public class WCL {
 	/**
 	 * Вектора содержат Set?
 	 */
-	public static final boolean Vector_Has_Set = true;
+	public static final boolean Vector_Set = true;
+	/**
+	 * Функция Set в векторе поддерживает вариант установки данных через число?<br>Если true: {@code Vector2f.Set2(3);} или {@code Vector2f.SetY(3);} иначе только {@code Vector2f.SetY(3);}
+	 */
+	public static final boolean Vector_Set_Number = true;
 }

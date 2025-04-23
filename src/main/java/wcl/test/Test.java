@@ -1,13 +1,12 @@
 package wcl.test;
 
-import wcl.Vector2f;
+import wcl.*;
 
 public class Test {
     public static void Print(String Message){ System.out.println(Message); }
 
     public static void main(String [] args){
-        Vector2f test = new Vector2f(2);
-        //test.Set(5);
-        Print(test.x + " | " + test.y);
+        Vector4f test = new Vector4f(2);
+        Vector3f test2 = new Vector3f(5.25f,3);
     }
 }
