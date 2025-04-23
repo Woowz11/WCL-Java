@@ -18,80 +18,244 @@ public class Vector3l {
 
 	/* Создание класса */
 
+	/** Создаёт Vector3l */
+	public Vector3l(){}
 	/**
-	 * Создаёт Vector3l с указанными {@code 1} данными типа {@code float}
+	 * Создаёт Vector3l с указанными {@code 1} данными
 	 * @param x Первые данные
 	 */
-	public Vector3l(float x){ this.x = (long)x; }
+	public Vector3l(float x){ Set(x) }
 	/**
-	 * Создаёт Vector3l с указанными {@code 2} данными типа {@code float}
-	 * @param x Первые данные
-	 * @param y Вторые данные
-	 */
-	public Vector3l(float x, float y){ this.x = (long)x; this.y = (long)y; }
-	/**
-	 * Создаёт Vector3l с указанными {@code 3} данными типа {@code float}
-	 * @param x Первые данные
-	 * @param y Вторые данные
-	 * @param z Третьи данные
-	 */
-	public Vector3l(float x, float y, float z){ this.x = (long)x; this.y = (long)y; this.z = (long)z; }
-
-	/**
-	 * Создаёт Vector3l с указанными {@code 1} данными типа {@code double}
-	 * @param x Первые данные
-	 */
-	public Vector3l(double x){ this.x = (long)x; }
-	/**
-	 * Создаёт Vector3l с указанными {@code 2} данными типа {@code double}
+	 * Создаёт Vector3l с указанными {@code 2} данными
 	 * @param x Первые данные
 	 * @param y Вторые данные
 	 */
-	public Vector3l(double x, double y){ this.x = (long)x; this.y = (long)y; }
+	public Vector3l(float x, float y){ Set(x, y) }
 	/**
-	 * Создаёт Vector3l с указанными {@code 3} данными типа {@code double}
+	 * Создаёт Vector3l с указанными {@code 3} данными
 	 * @param x Первые данные
 	 * @param y Вторые данные
 	 * @param z Третьи данные
 	 */
-	public Vector3l(double x, double y, double z){ this.x = (long)x; this.y = (long)y; this.z = (long)z; }
+	public Vector3l(float x, float y, float z){ Set(x, y, z) }
 
 	/**
-	 * Создаёт Vector3l с указанными {@code 1} данными типа {@code int}
+	 * Создаёт Vector3l с указанными {@code 1} данными
 	 * @param x Первые данные
 	 */
-	public Vector3l(int x){ this.x = (long)x; }
+	public Vector3l(double x){ Set(x) }
 	/**
-	 * Создаёт Vector3l с указанными {@code 2} данными типа {@code int}
+	 * Создаёт Vector3l с указанными {@code 2} данными
 	 * @param x Первые данные
 	 * @param y Вторые данные
 	 */
-	public Vector3l(int x, int y){ this.x = (long)x; this.y = (long)y; }
+	public Vector3l(double x, double y){ Set(x, y) }
 	/**
-	 * Создаёт Vector3l с указанными {@code 3} данными типа {@code int}
+	 * Создаёт Vector3l с указанными {@code 3} данными
 	 * @param x Первые данные
 	 * @param y Вторые данные
 	 * @param z Третьи данные
 	 */
-	public Vector3l(int x, int y, int z){ this.x = (long)x; this.y = (long)y; this.z = (long)z; }
+	public Vector3l(double x, double y, double z){ Set(x, y, z) }
 
 	/**
-	 * Создаёт Vector3l с указанными {@code 1} данными типа {@code long}
+	 * Создаёт Vector3l с указанными {@code 1} данными
 	 * @param x Первые данные
 	 */
-	public Vector3l(long x){ this.x = x; }
+	public Vector3l(int x){ Set(x) }
 	/**
-	 * Создаёт Vector3l с указанными {@code 2} данными типа {@code long}
+	 * Создаёт Vector3l с указанными {@code 2} данными
 	 * @param x Первые данные
 	 * @param y Вторые данные
 	 */
-	public Vector3l(long x, long y){ this.x = x; this.y = y; }
+	public Vector3l(int x, int y){ Set(x, y) }
 	/**
-	 * Создаёт Vector3l с указанными {@code 3} данными типа {@code long}
+	 * Создаёт Vector3l с указанными {@code 3} данными
 	 * @param x Первые данные
 	 * @param y Вторые данные
 	 * @param z Третьи данные
 	 */
-	public Vector3l(long x, long y, long z){ this.x = x; this.y = y; this.z = z; }
+	public Vector3l(int x, int y, int z){ Set(x, y, z) }
 
+	/**
+	 * Создаёт Vector3l с указанными {@code 1} данными
+	 * @param x Первые данные
+	 */
+	public Vector3l(long x){ Set(x) }
+	/**
+	 * Создаёт Vector3l с указанными {@code 2} данными
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 */
+	public Vector3l(long x, long y){ Set(x, y) }
+	/**
+	 * Создаёт Vector3l с указанными {@code 3} данными
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 */
+	public Vector3l(long x, long y, long z){ Set(x, y, z) }
+
+	/* Назначение данных */
+
+	/**
+	 * Устанавливает Vector3l все {@code 1} данных, и остальные последним данным
+	 * @param v1 Первые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(float v1){ this.x = (long)v1;this.y = (long)v1;this.z = (long)v1; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 2} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(float v1, float v2){ this.x = (long)v1; this.y = (long)v2;this.z = (long)v2; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 3} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные 
+	 * @param v3 Третьи данные 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(float v1, float v2, float v3){ this.x = (long)v1; this.y = (long)v2; this.z = (long)v3; return this; }
+
+	/**
+	 * Устанавливает Vector3l все {@code 1} данных, и остальные последним данным
+	 * @param v1 Первые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(double v1){ this.x = (long)v1;this.y = (long)v1;this.z = (long)v1; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 2} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(double v1, double v2){ this.x = (long)v1; this.y = (long)v2;this.z = (long)v2; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 3} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные 
+	 * @param v3 Третьи данные 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(double v1, double v2, double v3){ this.x = (long)v1; this.y = (long)v2; this.z = (long)v3; return this; }
+
+	/**
+	 * Устанавливает Vector3l все {@code 1} данных, и остальные последним данным
+	 * @param v1 Первые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(int v1){ this.x = (long)v1;this.y = (long)v1;this.z = (long)v1; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 2} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(int v1, int v2){ this.x = (long)v1; this.y = (long)v2;this.z = (long)v2; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 3} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные 
+	 * @param v3 Третьи данные 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(int v1, int v2, int v3){ this.x = (long)v1; this.y = (long)v2; this.z = (long)v3; return this; }
+
+	/**
+	 * Устанавливает Vector3l все {@code 1} данных, и остальные последним данным
+	 * @param v1 Первые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(long v1){ this.x = v1;this.y = v1;this.z = v1; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 2} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные, заменяет оставшиеся 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(long v1, long v2){ this.x = v1; this.y = v2;this.z = v2; return this; }
+	/**
+	 * Устанавливает Vector3l все {@code 3} данных, и остальные последним данным
+	 * @param v1 Первые данные 
+	 * @param v2 Вторые данные 
+	 * @param v3 Третьи данные 
+	 * @return Результат
+ 	 */
+	public Vector3l Set(long v1, long v2, long v3){ this.x = v1; this.y = v2; this.z = v3; return this; }
+
+		/**
+		 * Копирует данные из Vector2f в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector2f v){ Set((long)v.x, (long)v.y, (long)v.y); return this; }
+		/**
+		 * Копирует данные из Vector3f в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector3f v){ Set((long)v.x, (long)v.y, (long)v.z); return this; }
+		/**
+		 * Копирует данные из Vector4f в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector4f v){ Set((long)v.x, (long)v.y, (long)v.z); return this; }
+		/**
+		 * Копирует данные из Vector2d в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector2d v){ Set((long)v.x, (long)v.y, (long)v.y); return this; }
+		/**
+		 * Копирует данные из Vector3d в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector3d v){ Set((long)v.x, (long)v.y, (long)v.z); return this; }
+		/**
+		 * Копирует данные из Vector4d в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector4d v){ Set((long)v.x, (long)v.y, (long)v.z); return this; }
+		/**
+		 * Копирует данные из Vector2i в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector2i v){ Set((long)v.x, (long)v.y, (long)v.y); return this; }
+		/**
+		 * Копирует данные из Vector3i в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector3i v){ Set((long)v.x, (long)v.y, (long)v.z); return this; }
+		/**
+		 * Копирует данные из Vector4i в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector4i v){ Set((long)v.x, (long)v.y, (long)v.z); return this; }
+		/**
+		 * Копирует данные из Vector2l в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector2l v){ Set(v.x, v.y, v.y); return this; }
+		/**
+		 * Копирует данные из Vector3l в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector3l v){ Set(v.x, v.y, v.z); return this; }
+		/**
+		 * Копирует данные из Vector4l в Vector3l
+		 * @param v Откуда копировать
+		 * @return Результат
+		 */
+		public Vector3l Set(Vector4l v){ Set(v.x, v.y, v.z); return this; }
 }
