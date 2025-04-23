@@ -6,7 +6,7 @@ import java.util.Map;
 /* Для большей информации: https://github.com/Woowz11/WCL-Java */
 
 /**
- * Класс содержит сгенерированную и другую информацию об WCL 1
+ * Класс содержит сгенерированную и другую информацию об WCL 3
  */
 public class WCL {
 	private WCL(){}
@@ -16,7 +16,7 @@ public class WCL {
 	/**
 	 * Версия WCL
 	 */
-	public static final int Version = 1;
+	public static final int Version = 3;
 
 
 	/* ===================================================== */
@@ -56,6 +56,10 @@ public class WCL {
 	 */
 	public static final boolean Vector_Set = true;
 	/**
+	 * Вектора содержат Get?
+	 */
+	public static final boolean Vector_Get = true;
+	/**
 	 * Вектора содержат Clear?
 	 */
 	public static final boolean Vector_Clear = true;
@@ -67,6 +71,10 @@ public class WCL {
 	 * Вектора содержат математику?
 	 */
 	public static final boolean Vector_Math = true;
+	/**
+	 * Вектора содержат более сложную математику?
+	 */
+	public static final boolean Vector_MathHard = true;
 
 	/* ----------------------------------------------------- */
 

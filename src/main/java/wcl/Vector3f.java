@@ -405,6 +405,37 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Set(Vector4l v){ Set((float)v.x, (float)v.y, (float)v.z); return this; }
 
+	/**
+	 * Получает данные x (1)
+	 * @return Данные
+	 */
+	public float GetX(){ return x; }
+	/**
+	 * Получает данные x (1)
+	 * @return Данные
+	 */
+	public float Get1(){ return x; }
+	/**
+	 * Получает данные y (2)
+	 * @return Данные
+	 */
+	public float GetY(){ return y; }
+	/**
+	 * Получает данные y (2)
+	 * @return Данные
+	 */
+	public float Get2(){ return y; }
+	/**
+	 * Получает данные z (3)
+	 * @return Данные
+	 */
+	public float GetZ(){ return z; }
+	/**
+	 * Получает данные z (3)
+	 * @return Данные
+	 */
+	public float Get3(){ return z; }
+
 	/* Дополнительные назначение данных */
 
 	/**
@@ -416,6 +447,7 @@ public class Vector3f extends Vector {
 	/* Константы */
 
 	/**
+	 * Создаёт Vector3f со значениями 0, 0, 0
 	 * @return Vector3f со значениями 0, 0, 0
 	 */
 	public static Vector3f ZERO(){ return new Vector3f(0, 0, 0); }
@@ -425,6 +457,7 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Zero(){ Set(0, 0, 0); return this; }
 	/**
+	 * Создаёт Vector3f со значениями 1, 1, 1
 	 * @return Vector3f со значениями 1, 1, 1
 	 */
 	public static Vector3f ONE(){ return new Vector3f(1, 1, 1); }
@@ -434,6 +467,7 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f One(){ Set(1, 1, 1); return this; }
 	/**
+	 * Создаёт Vector3f со значениями 1, 1, 1
 	 * @return Vector3f со значениями 1, 1, 1
 	 */
 	public static Vector3f PLUS(){ return new Vector3f(1, 1, 1); }
@@ -443,6 +477,7 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Plus(){ Set(1, 1, 1); return this; }
 	/**
+	 * Создаёт Vector3f со значениями -1, -1, -1
 	 * @return Vector3f со значениями -1, -1, -1
 	 */
 	public static Vector3f MINUS(){ return new Vector3f(-1, -1, -1); }
@@ -475,6 +510,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Add(float x, float y, float z){ this.x += x; this.y += y; this.z += z; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddX(float v1){ this.x += v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Add1(float x){ this.x += x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddY(float v2){ this.y += v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Add2(float y){ this.y += y; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddZ(float v3){ this.z += v3; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Add3(float z){ this.z += z; return this; }
 	/**
 	 * Прибавляет Vector2f к Vector3f
 	 * @param v Вектор
@@ -515,6 +586,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Add(double x, double y, double z){ this.x += (float)x; this.y += (float)y; this.z += (float)z; return this; }
 	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddX(double v1){ this.x += (float)v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Add1(double x){ this.x += (float)x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddY(double v2){ this.y += (float)v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Add2(double y){ this.y += (float)y; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddZ(double v3){ this.z += (float)v3; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Add3(double z){ this.z += (float)z; return this; }
+	/**
 	 * Прибавляет Vector2d к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -553,6 +660,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Add(int x, int y, int z){ this.x += (float)x; this.y += (float)y; this.z += (float)z; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddX(int v1){ this.x += (float)v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Add1(int x){ this.x += (float)x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddY(int v2){ this.y += (float)v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Add2(int y){ this.y += (float)y; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddZ(int v3){ this.z += (float)v3; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Add3(int z){ this.z += (float)z; return this; }
 	/**
 	 * Прибавляет Vector2i к Vector3f
 	 * @param v Вектор
@@ -593,6 +736,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Add(long x, long y, long z){ this.x += (float)x; this.y += (float)y; this.z += (float)z; return this; }
 	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddX(long v1){ this.x += (float)v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Add1(long x){ this.x += (float)x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddY(long v2){ this.y += (float)v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Add2(long y){ this.y += (float)y; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f AddZ(long v3){ this.z += (float)v3; return this; }
+	/**
+	 * Прибавляет данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Add3(long z){ this.z += (float)z; return this; }
+	/**
 	 * Прибавляет Vector2l к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -610,6 +789,7 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Add(Vector4l v){ Add(v.x, v.y, v.z); return this; }
+
 	/**
 	 * Умножает данные внутри Vector3f на указанные
 	 * @param xyz Первые данные, умножает оставшиеся
@@ -631,6 +811,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Mul(float x, float y, float z){ this.x *= x; this.y *= y; this.z *= z; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulX(float v1){ this.x *= v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul1(float x){ this.x *= x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulY(float v2){ this.y *= v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul2(float y){ this.y *= y; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulZ(float v3){ this.z *= v3; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul3(float z){ this.z *= z; return this; }
 	/**
 	 * Умножает Vector2f к Vector3f
 	 * @param v Вектор
@@ -671,6 +887,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Mul(double x, double y, double z){ this.x *= (float)x; this.y *= (float)y; this.z *= (float)z; return this; }
 	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulX(double v1){ this.x *= (float)v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul1(double x){ this.x *= (float)x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulY(double v2){ this.y *= (float)v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul2(double y){ this.y *= (float)y; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulZ(double v3){ this.z *= (float)v3; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul3(double z){ this.z *= (float)z; return this; }
+	/**
 	 * Умножает Vector2d к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -709,6 +961,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Mul(int x, int y, int z){ this.x *= (float)x; this.y *= (float)y; this.z *= (float)z; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulX(int v1){ this.x *= (float)v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul1(int x){ this.x *= (float)x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulY(int v2){ this.y *= (float)v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul2(int y){ this.y *= (float)y; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulZ(int v3){ this.z *= (float)v3; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul3(int z){ this.z *= (float)z; return this; }
 	/**
 	 * Умножает Vector2i к Vector3f
 	 * @param v Вектор
@@ -749,6 +1037,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Mul(long x, long y, long z){ this.x *= (float)x; this.y *= (float)y; this.z *= (float)z; return this; }
 	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulX(long v1){ this.x *= (float)v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul1(long x){ this.x *= (float)x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulY(long v2){ this.y *= (float)v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul2(long y){ this.y *= (float)y; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f MulZ(long v3){ this.z *= (float)v3; return this; }
+	/**
+	 * Умножает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Mul3(long z){ this.z *= (float)z; return this; }
+	/**
 	 * Умножает Vector2l к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -766,6 +1090,7 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Mul(Vector4l v){ Mul(v.x, v.y, v.z); return this; }
+
 	/**
 	 * Вычитает данные внутри Vector3f на указанные
 	 * @param xyz Первые данные, вычитает оставшиеся
@@ -787,6 +1112,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Sub(float x, float y, float z){ this.x -= x; this.y -= y; this.z -= z; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubX(float v1){ this.x -= v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub1(float x){ this.x -= x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubY(float v2){ this.y -= v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub2(float y){ this.y -= y; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubZ(float v3){ this.z -= v3; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub3(float z){ this.z -= z; return this; }
 	/**
 	 * Вычитает Vector2f к Vector3f
 	 * @param v Вектор
@@ -827,6 +1188,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Sub(double x, double y, double z){ this.x -= (float)x; this.y -= (float)y; this.z -= (float)z; return this; }
 	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubX(double v1){ this.x -= (float)v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub1(double x){ this.x -= (float)x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubY(double v2){ this.y -= (float)v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub2(double y){ this.y -= (float)y; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubZ(double v3){ this.z -= (float)v3; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub3(double z){ this.z -= (float)z; return this; }
+	/**
 	 * Вычитает Vector2d к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -865,6 +1262,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Sub(int x, int y, int z){ this.x -= (float)x; this.y -= (float)y; this.z -= (float)z; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubX(int v1){ this.x -= (float)v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub1(int x){ this.x -= (float)x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubY(int v2){ this.y -= (float)v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub2(int y){ this.y -= (float)y; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubZ(int v3){ this.z -= (float)v3; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub3(int z){ this.z -= (float)z; return this; }
 	/**
 	 * Вычитает Vector2i к Vector3f
 	 * @param v Вектор
@@ -905,6 +1338,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Sub(long x, long y, long z){ this.x -= (float)x; this.y -= (float)y; this.z -= (float)z; return this; }
 	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubX(long v1){ this.x -= (float)v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub1(long x){ this.x -= (float)x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubY(long v2){ this.y -= (float)v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub2(long y){ this.y -= (float)y; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f SubZ(long v3){ this.z -= (float)v3; return this; }
+	/**
+	 * Вычитает данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Sub3(long z){ this.z -= (float)z; return this; }
+	/**
 	 * Вычитает Vector2l к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -922,6 +1391,7 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Sub(Vector4l v){ Sub(v.x, v.y, v.z); return this; }
+
 	/**
 	 * Делит данные внутри Vector3f на указанные
 	 * @param xyz Первые данные, делит оставшиеся
@@ -943,6 +1413,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Div(float x, float y, float z){ this.x /= x; this.y /= y; this.z /= z; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivX(float v1){ this.x /= v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Div1(float x){ this.x /= x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivY(float v2){ this.y /= v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Div2(float y){ this.y /= y; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivZ(float v3){ this.z /= v3; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Div3(float z){ this.z /= z; return this; }
 	/**
 	 * Делит Vector2f к Vector3f
 	 * @param v Вектор
@@ -983,6 +1489,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Div(double x, double y, double z){ this.x /= (float)x; this.y /= (float)y; this.z /= (float)z; return this; }
 	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivX(double v1){ this.x /= (float)v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Div1(double x){ this.x /= (float)x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivY(double v2){ this.y /= (float)v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Div2(double y){ this.y /= (float)y; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivZ(double v3){ this.z /= (float)v3; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Div3(double z){ this.z /= (float)z; return this; }
+	/**
 	 * Делит Vector2d к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -1021,6 +1563,42 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Div(int x, int y, int z){ this.x /= (float)x; this.y /= (float)y; this.z /= (float)z; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivX(int v1){ this.x /= (float)v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Div1(int x){ this.x /= (float)x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivY(int v2){ this.y /= (float)v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Div2(int y){ this.y /= (float)y; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivZ(int v3){ this.z /= (float)v3; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Div3(int z){ this.z /= (float)z; return this; }
 	/**
 	 * Делит Vector2i к Vector3f
 	 * @param v Вектор
@@ -1061,6 +1639,42 @@ public class Vector3f extends Vector {
 	 */
 	public Vector3f Div(long x, long y, long z){ this.x /= (float)x; this.y /= (float)y; this.z /= (float)z; return this; }
 	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivX(long v1){ this.x /= (float)v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector3f Div1(long x){ this.x /= (float)x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivY(long v2){ this.y /= (float)v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector3f Div2(long y){ this.y /= (float)y; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param v3 Данные
+	 * @return Результат
+	 */
+	public Vector3f DivZ(long v3){ this.z /= (float)v3; return this; }
+	/**
+	 * Делит данные z (2)
+	 * @param z Данные
+	 * @return Результат
+	 */
+	public Vector3f Div3(long z){ this.z /= (float)z; return this; }
+	/**
 	 * Делит Vector2l к Vector3f
 	 * @param v Вектор
 	 * @return Результат
@@ -1078,6 +1692,146 @@ public class Vector3f extends Vector {
 	 * @return Результат
 	 */
 	public Vector3f Div(Vector4l v){ Div(v.x, v.y, v.z); return this; }
+
+	/* Сложная математика */
+
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @return Скалярное произведение
+	 */
+	public float Dot(float x, float y, float z){ return this.x * x + this.y * y + this.z * z; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector3f
+	 * @return Скалярное произведение
+	 */
+	public float Dot(Vector3f v){ return Dot(v.x, v.y, v.z); }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @return Скалярное произведение
+	 */
+	public float Dot(double x, double y, double z){ return this.x * (float)x + this.y * (float)y + this.z * (float)z; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector3d
+	 * @return Скалярное произведение
+	 */
+	public float Dot(Vector3d v){ return Dot(v.x, v.y, v.z); }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @return Скалярное произведение
+	 */
+	public float Dot(int x, int y, int z){ return this.x * (float)x + this.y * (float)y + this.z * (float)z; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector3i
+	 * @return Скалярное произведение
+	 */
+	public float Dot(Vector3i v){ return Dot(v.x, v.y, v.z); }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @return Скалярное произведение
+	 */
+	public float Dot(long x, long y, long z){ return this.x * (float)x + this.y * (float)y + this.z * (float)z; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector3l
+	 * @return Скалярное произведение
+	 */
+	public float Dot(Vector3l v){ return Dot(v.x, v.y, v.z); }
+
+	/**
+	 * Квадрат длины вектора
+	 * @return Квадрат длины вектора
+	 */
+	public double LengthSquared(){ return x * x + y * y + z * z; }
+
+	/**
+	 * Вычисляет длину вектора
+	 * @return Длина вектора
+	 */
+	public double Length(){ return Math.sqrt(LengthSquared()); }
+
+	/**
+	 * Нормализует вектор (делая его длину 1)
+	 * @return Результат
+	 */
+	public Vector3f Normalize(){ float l = (float)Length(); return Set(this.x / l, this.y / l, this.z / l); }
+
+	/**
+	 * Смешивает Vector3f и Vector3f по {@code t}/{@code 100%} - Линейная интерполяция
+	 * @param v Из какого вектора брать данные
+	 * @param t Процент соотношения {@code t}/{@code 100%}
+	 * @return Результат
+	 */
+	public Vector3f Lerp(Vector3f v, float t){ return Set(x + (v.x - x) * t, y + (v.y - y) * t, z + (v.z - z) * t); }
+	/**
+	 * Смешивает Vector3f и Vector3f по {@code t}/{@code 100%} - Линейная интерполяция
+	 * @param v Из какого вектора брать данные
+	 * @param t Процент соотношения {@code t}/{@code 100%}
+	 * @return Результат
+	 */
+	public Vector3f Lerp(Vector3f v, double t){ return Set((double)(x + (v.x - x)) * t, (double)(y + (v.y - y)) * t, (double)(z + (v.z - z)) * t); }
+
+	/**
+	 * Поворачивает вектор по радианам
+	 * @param rad Радиан
+	 * @return Результат
+	 */
+	public Vector3f Rotate(float rad){
+		double s = Math.sin(rad);
+		double c = Math.cos(rad);
+		Set((float)(x * c - y * s), (float)(x * s + y * c), z);
+		return this;
+	}
+	/**
+	 * Поворачивает вектор по градусам
+	 * @param deg Градус
+	 * @return Результат
+	 */
+	public Vector3f RotateDeg(float deg){
+		double rad = Math.toRadians(deg);
+		return Rotate(rad);
+	}
+	/**
+	 * Поворачивает вектор по радианам
+	 * @param rad Радиан
+	 * @return Результат
+	 */
+	public Vector3f Rotate(double rad){
+		double s = Math.sin(rad);
+		double c = Math.cos(rad);
+		Set((float)(x * c - y * s), (float)(x * s + y * c), z);
+		return this;
+	}
+	/**
+	 * Поворачивает вектор по градусам
+	 * @param deg Градус
+	 * @return Результат
+	 */
+	public Vector3f RotateDeg(double deg){
+		double rad = Math.toRadians(deg);
+		return Rotate(rad);
+	}
+
+	/**
+	 * Вычисляет проекцию вектора на другой вектор
+	 * @param v Другой вектор
+	 * @return Результат
+	 */
+	public Vector3f Poject(Vector3f v){ double dot = Dot(v); double lenSq = v.Dot(v); return Set(v.Clone().Mul(dot / lenSq)); }
 
 	/* Остальное */
 

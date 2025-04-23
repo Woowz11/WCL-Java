@@ -295,6 +295,27 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Set(Vector4l v){ Set((double)v.x, (double)v.y); return this; }
 
+	/**
+	 * Получает данные x (1)
+	 * @return Данные
+	 */
+	public double GetX(){ return x; }
+	/**
+	 * Получает данные x (1)
+	 * @return Данные
+	 */
+	public double Get1(){ return x; }
+	/**
+	 * Получает данные y (2)
+	 * @return Данные
+	 */
+	public double GetY(){ return y; }
+	/**
+	 * Получает данные y (2)
+	 * @return Данные
+	 */
+	public double Get2(){ return y; }
+
 	/* Дополнительные назначение данных */
 
 	/**
@@ -306,6 +327,7 @@ public class Vector2d extends Vector {
 	/* Константы */
 
 	/**
+	 * Создаёт Vector2d со значениями 0, 0
 	 * @return Vector2d со значениями 0, 0
 	 */
 	public static Vector2d ZERO(){ return new Vector2d(0, 0); }
@@ -315,6 +337,7 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Zero(){ Set(0, 0); return this; }
 	/**
+	 * Создаёт Vector2d со значениями 1, 1
 	 * @return Vector2d со значениями 1, 1
 	 */
 	public static Vector2d ONE(){ return new Vector2d(1, 1); }
@@ -324,6 +347,7 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d One(){ Set(1, 1); return this; }
 	/**
+	 * Создаёт Vector2d со значениями 1, 1
 	 * @return Vector2d со значениями 1, 1
 	 */
 	public static Vector2d PLUS(){ return new Vector2d(1, 1); }
@@ -333,6 +357,7 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Plus(){ Set(1, 1); return this; }
 	/**
+	 * Создаёт Vector2d со значениями -1, -1
 	 * @return Vector2d со значениями -1, -1
 	 */
 	public static Vector2d MINUS(){ return new Vector2d(-1, -1); }
@@ -357,6 +382,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Add(float x, float y){ this.x += (double)x; this.y += (double)y; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddX(float v1){ this.x += (double)v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Add1(float x){ this.x += (double)x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddY(float v2){ this.y += (double)v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Add2(float y){ this.y += (double)y; return this; }
 	/**
 	 * Прибавляет Vector2f к Vector2d
 	 * @param v Вектор
@@ -389,6 +438,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Add(double x, double y){ this.x += x; this.y += y; return this; }
 	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddX(double v1){ this.x += v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Add1(double x){ this.x += x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddY(double v2){ this.y += v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Add2(double y){ this.y += y; return this; }
+	/**
 	 * Прибавляет Vector2d к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -419,6 +492,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Add(int x, int y){ this.x += (double)x; this.y += (double)y; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddX(int v1){ this.x += (double)v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Add1(int x){ this.x += (double)x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddY(int v2){ this.y += (double)v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Add2(int y){ this.y += (double)y; return this; }
 	/**
 	 * Прибавляет Vector2i к Vector2d
 	 * @param v Вектор
@@ -451,6 +548,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Add(long x, long y){ this.x += (double)x; this.y += (double)y; return this; }
 	/**
+	 * Прибавляет данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddX(long v1){ this.x += (double)v1; return this; }
+	/**
+	 * Прибавляет данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Add1(long x){ this.x += (double)x; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d AddY(long v2){ this.y += (double)v2; return this; }
+	/**
+	 * Прибавляет данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Add2(long y){ this.y += (double)y; return this; }
+	/**
 	 * Прибавляет Vector2l к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -468,6 +589,7 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Add(Vector4l v){ Add(v.x, v.y); return this; }
+
 	/**
 	 * Умножает данные внутри Vector2d на указанные
 	 * @param xy Первые данные, умножает оставшиеся
@@ -481,6 +603,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Mul(float x, float y){ this.x *= (double)x; this.y *= (double)y; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulX(float v1){ this.x *= (double)v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul1(float x){ this.x *= (double)x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulY(float v2){ this.y *= (double)v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul2(float y){ this.y *= (double)y; return this; }
 	/**
 	 * Умножает Vector2f к Vector2d
 	 * @param v Вектор
@@ -513,6 +659,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Mul(double x, double y){ this.x *= x; this.y *= y; return this; }
 	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulX(double v1){ this.x *= v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul1(double x){ this.x *= x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulY(double v2){ this.y *= v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul2(double y){ this.y *= y; return this; }
+	/**
 	 * Умножает Vector2d к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -543,6 +713,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Mul(int x, int y){ this.x *= (double)x; this.y *= (double)y; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulX(int v1){ this.x *= (double)v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul1(int x){ this.x *= (double)x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulY(int v2){ this.y *= (double)v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul2(int y){ this.y *= (double)y; return this; }
 	/**
 	 * Умножает Vector2i к Vector2d
 	 * @param v Вектор
@@ -575,6 +769,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Mul(long x, long y){ this.x *= (double)x; this.y *= (double)y; return this; }
 	/**
+	 * Умножает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulX(long v1){ this.x *= (double)v1; return this; }
+	/**
+	 * Умножает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul1(long x){ this.x *= (double)x; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d MulY(long v2){ this.y *= (double)v2; return this; }
+	/**
+	 * Умножает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Mul2(long y){ this.y *= (double)y; return this; }
+	/**
 	 * Умножает Vector2l к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -592,6 +810,7 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Mul(Vector4l v){ Mul(v.x, v.y); return this; }
+
 	/**
 	 * Вычитает данные внутри Vector2d на указанные
 	 * @param xy Первые данные, вычитает оставшиеся
@@ -605,6 +824,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Sub(float x, float y){ this.x -= (double)x; this.y -= (double)y; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubX(float v1){ this.x -= (double)v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub1(float x){ this.x -= (double)x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubY(float v2){ this.y -= (double)v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub2(float y){ this.y -= (double)y; return this; }
 	/**
 	 * Вычитает Vector2f к Vector2d
 	 * @param v Вектор
@@ -637,6 +880,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Sub(double x, double y){ this.x -= x; this.y -= y; return this; }
 	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubX(double v1){ this.x -= v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub1(double x){ this.x -= x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubY(double v2){ this.y -= v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub2(double y){ this.y -= y; return this; }
+	/**
 	 * Вычитает Vector2d к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -667,6 +934,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Sub(int x, int y){ this.x -= (double)x; this.y -= (double)y; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubX(int v1){ this.x -= (double)v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub1(int x){ this.x -= (double)x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubY(int v2){ this.y -= (double)v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub2(int y){ this.y -= (double)y; return this; }
 	/**
 	 * Вычитает Vector2i к Vector2d
 	 * @param v Вектор
@@ -699,6 +990,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Sub(long x, long y){ this.x -= (double)x; this.y -= (double)y; return this; }
 	/**
+	 * Вычитает данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubX(long v1){ this.x -= (double)v1; return this; }
+	/**
+	 * Вычитает данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub1(long x){ this.x -= (double)x; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d SubY(long v2){ this.y -= (double)v2; return this; }
+	/**
+	 * Вычитает данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Sub2(long y){ this.y -= (double)y; return this; }
+	/**
 	 * Вычитает Vector2l к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -716,6 +1031,7 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Sub(Vector4l v){ Sub(v.x, v.y); return this; }
+
 	/**
 	 * Делит данные внутри Vector2d на указанные
 	 * @param xy Первые данные, делит оставшиеся
@@ -729,6 +1045,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Div(float x, float y){ this.x /= (double)x; this.y /= (double)y; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivX(float v1){ this.x /= (double)v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Div1(float x){ this.x /= (double)x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivY(float v2){ this.y /= (double)v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Div2(float y){ this.y /= (double)y; return this; }
 	/**
 	 * Делит Vector2f к Vector2d
 	 * @param v Вектор
@@ -761,6 +1101,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Div(double x, double y){ this.x /= x; this.y /= y; return this; }
 	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivX(double v1){ this.x /= v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Div1(double x){ this.x /= x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivY(double v2){ this.y /= v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Div2(double y){ this.y /= y; return this; }
+	/**
 	 * Делит Vector2d к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -791,6 +1155,30 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Div(int x, int y){ this.x /= (double)x; this.y /= (double)y; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivX(int v1){ this.x /= (double)v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Div1(int x){ this.x /= (double)x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivY(int v2){ this.y /= (double)v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Div2(int y){ this.y /= (double)y; return this; }
 	/**
 	 * Делит Vector2i к Vector2d
 	 * @param v Вектор
@@ -823,6 +1211,30 @@ public class Vector2d extends Vector {
 	 */
 	public Vector2d Div(long x, long y){ this.x /= (double)x; this.y /= (double)y; return this; }
 	/**
+	 * Делит данные x (0)
+	 * @param v1 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivX(long v1){ this.x /= (double)v1; return this; }
+	/**
+	 * Делит данные x (0)
+	 * @param x Данные
+	 * @return Результат
+	 */
+	public Vector2d Div1(long x){ this.x /= (double)x; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param v2 Данные
+	 * @return Результат
+	 */
+	public Vector2d DivY(long v2){ this.y /= (double)v2; return this; }
+	/**
+	 * Делит данные y (1)
+	 * @param y Данные
+	 * @return Результат
+	 */
+	public Vector2d Div2(long y){ this.y /= (double)y; return this; }
+	/**
 	 * Делит Vector2l к Vector2d
 	 * @param v Вектор
 	 * @return Результат
@@ -840,6 +1252,142 @@ public class Vector2d extends Vector {
 	 * @return Результат
 	 */
 	public Vector2d Div(Vector4l v){ Div(v.x, v.y); return this; }
+
+	/* Сложная математика */
+
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Скалярное произведение
+	 */
+	public double Dot(float x, float y){ return this.x * (double)x + this.y * (double)y; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector2f
+	 * @return Скалярное произведение
+	 */
+	public double Dot(Vector2f v){ return Dot(v.x, v.y); }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Скалярное произведение
+	 */
+	public double Dot(double x, double y){ return this.x * x + this.y * y; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector2d
+	 * @return Скалярное произведение
+	 */
+	public double Dot(Vector2d v){ return Dot(v.x, v.y); }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Скалярное произведение
+	 */
+	public double Dot(int x, int y){ return this.x * (double)x + this.y * (double)y; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector2i
+	 * @return Скалярное произведение
+	 */
+	public double Dot(Vector2i v){ return Dot(v.x, v.y); }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Скалярное произведение
+	 */
+	public double Dot(long x, long y){ return this.x * (double)x + this.y * (double)y; }
+	/**
+	 * Вычисляет скалярное произведение
+	 * @param v Vector2l
+	 * @return Скалярное произведение
+	 */
+	public double Dot(Vector2l v){ return Dot(v.x, v.y); }
+
+	/**
+	 * Квадрат длины вектора
+	 * @return Квадрат длины вектора
+	 */
+	public double LengthSquared(){ return x * x + y * y; }
+
+	/**
+	 * Вычисляет длину вектора
+	 * @return Длина вектора
+	 */
+	public double Length(){ return Math.sqrt(LengthSquared()); }
+
+	/**
+	 * Нормализует вектор (делая его длину 1)
+	 * @return Результат
+	 */
+	public Vector2d Normalize(){ double l = Length(); return Set(this.x / l, this.y / l); }
+
+	/**
+	 * Смешивает Vector2d и Vector2d по {@code t}/{@code 100%} - Линейная интерполяция
+	 * @param v Из какого вектора брать данные
+	 * @param t Процент соотношения {@code t}/{@code 100%}
+	 * @return Результат
+	 */
+	public Vector2d Lerp(Vector2d v, float t){ return Set((float)(x + (v.x - x)) * t, (float)(y + (v.y - y)) * t); }
+	/**
+	 * Смешивает Vector2d и Vector2d по {@code t}/{@code 100%} - Линейная интерполяция
+	 * @param v Из какого вектора брать данные
+	 * @param t Процент соотношения {@code t}/{@code 100%}
+	 * @return Результат
+	 */
+	public Vector2d Lerp(Vector2d v, double t){ return Set(x + (v.x - x) * t, y + (v.y - y) * t); }
+
+	/**
+	 * Поворачивает вектор по радианам
+	 * @param rad Радиан
+	 * @return Результат
+	 */
+	public Vector2d Rotate(float rad){
+		double s = Math.sin(rad);
+		double c = Math.cos(rad);
+		Set(x * c - y * s, x * s + y * c);
+		return this;
+	}
+	/**
+	 * Поворачивает вектор по градусам
+	 * @param deg Градус
+	 * @return Результат
+	 */
+	public Vector2d RotateDeg(float deg){
+		double rad = Math.toRadians(deg);
+		return Rotate(rad);
+	}
+	/**
+	 * Поворачивает вектор по радианам
+	 * @param rad Радиан
+	 * @return Результат
+	 */
+	public Vector2d Rotate(double rad){
+		double s = Math.sin(rad);
+		double c = Math.cos(rad);
+		Set(x * c - y * s, x * s + y * c);
+		return this;
+	}
+	/**
+	 * Поворачивает вектор по градусам
+	 * @param deg Градус
+	 * @return Результат
+	 */
+	public Vector2d RotateDeg(double deg){
+		double rad = Math.toRadians(deg);
+		return Rotate(rad);
+	}
+
+	/**
+	 * Вычисляет проекцию вектора на другой вектор
+	 * @param v Другой вектор
+	 * @return Результат
+	 */
+	public Vector2d Poject(Vector2d v){ double dot = Dot(v); double lenSq = v.Dot(v); return Set(v.Clone().Mul(dot / lenSq)); }
 
 	/* Остальное */
 
