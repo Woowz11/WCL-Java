@@ -37,7 +37,7 @@ loadScripts(document, 'script');</script>
 <li>
 <p>Summary:</p>
 <ul>
-<li>Nested</li>
+<li><a href="#nested-class-summary">Nested</a></li>
 <li><a href="#field-summary">Field</a></li>
 <li><a href="#constructor-summary">Constr</a></li>
 <li><a href="#method-summary">Method</a></li>
@@ -48,7 +48,7 @@ loadScripts(document, 'script');</script>
 <ul>
 <li><a href="#field-detail">Field</a></li>
 <li><a href="#constructor-detail">Constr</a></li>
-<li>Method</li>
+<li><a href="#method-detail">Method</a></li>
 </ul>
 </li>
 </ul>
@@ -57,7 +57,7 @@ loadScripts(document, 'script');</script>
 <div id="navbar-sub-list">
 <ul class="sub-nav-list">
 <li>Summary:&nbsp;</li>
-<li>Nested&nbsp;|&nbsp;</li>
+<li><a href="#nested-class-summary">Nested</a>&nbsp;|&nbsp;</li>
 <li><a href="#field-summary">Field</a>&nbsp;|&nbsp;</li>
 <li><a href="#constructor-summary">Constr</a>&nbsp;|&nbsp;</li>
 <li><a href="#method-summary">Method</a></li>
@@ -66,7 +66,7 @@ loadScripts(document, 'script');</script>
 <li>Detail:&nbsp;</li>
 <li><a href="#field-detail">Field</a>&nbsp;|&nbsp;</li>
 <li><a href="#constructor-detail">Constr</a>&nbsp;|&nbsp;</li>
-<li>Method</li>
+<li><a href="#method-detail">Method</a></li>
 </ul>
 </div>
 <div class="nav-list-search"><a href="../search.html">SEARCH</a>
@@ -85,16 +85,27 @@ loadScripts(document, 'script');</script>
 <h1 title="Class Vector2i" class="title">Class Vector2i</h1>
 </div>
 <div class="inheritance" title="Inheritance Tree"><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">java.lang.Object</a>
+<div class="inheritance"><a href="Vector.html" title="class in wcl">wcl.Vector</a>
 <div class="inheritance">wcl.Vector2i</div>
+</div>
 </div>
 <section class="class-description" id="class-description">
 <hr>
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">Vector2i</span>
-<span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
+<span class="extends-implements">extends <a href="Vector.html" title="class in wcl">Vector</a></span></div>
 <div class="block">Класс содержащий в себе 2 данных типа int</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
+<!-- ======== NESTED CLASS SUMMARY ======== -->
+<li>
+<section class="nested-class-summary" id="nested-class-summary">
+<h2>Nested Class Summary</h2>
+<div class="inherited-list">
+<h2 id="nested-classes-inherited-from-class-wcl.Vector">Nested classes/interfaces inherited from class&nbsp;wcl.<a href="Vector.html" title="class in wcl">Vector</a></h2>
+<code><a href="Vector.VectorType.html" title="enum class in wcl">Vector.VectorType</a></code></div>
+</section>
+</li>
 <!-- =========== FIELD SUMMARY =========== -->
 <li>
 <section class="field-summary" id="field-summary">
@@ -115,6 +126,9 @@ loadScripts(document, 'script');</script>
 <div class="block">Вторые данные</div>
 </div>
 </div>
+<div class="inherited-list">
+<h3 id="fields-inherited-from-class-wcl.Vector">Fields inherited from class&nbsp;wcl.<a href="Vector.html" title="class in wcl">Vector</a></h3>
+<code><a href="Vector.html#Count">Count</a>, <a href="Vector.html#Type">Type</a></code></div>
 </section>
 </li>
 <!-- ======== CONSTRUCTOR SUMMARY ======== -->
@@ -125,41 +139,45 @@ loadScripts(document, 'script');</script>
 <div class="summary-table two-column-summary">
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(double)" class="member-name-link">Vector2i</a><wbr>(double&nbsp;x)</code></div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">Vector2i</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>double</code></div>
+<div class="block">Создаёт Vector2i</div>
 </div>
-<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(double,double)" class="member-name-link">Vector2i</a><wbr>(double&nbsp;x,
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(double)" class="member-name-link">Vector2i</a><wbr>(double&nbsp;xy)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
+</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(double,double)" class="member-name-link">Vector2i</a><wbr>(double&nbsp;x,
  double&nbsp;y)</code></div>
-<div class="col-last odd-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>double</code></div>
-</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(float)" class="member-name-link">Vector2i</a><wbr>(float&nbsp;x)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>float</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 </div>
-<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(float,float)" class="member-name-link">Vector2i</a><wbr>(float&nbsp;x,
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(float)" class="member-name-link">Vector2i</a><wbr>(float&nbsp;xy)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
+</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(float,float)" class="member-name-link">Vector2i</a><wbr>(float&nbsp;x,
  float&nbsp;y)</code></div>
-<div class="col-last odd-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>float</code></div>
-</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(int)" class="member-name-link">Vector2i</a><wbr>(int&nbsp;x)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>int</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 </div>
-<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(int,int)" class="member-name-link">Vector2i</a><wbr>(int&nbsp;x,
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(int)" class="member-name-link">Vector2i</a><wbr>(int&nbsp;xy)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
+</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(int,int)" class="member-name-link">Vector2i</a><wbr>(int&nbsp;x,
  int&nbsp;y)</code></div>
-<div class="col-last odd-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>int</code></div>
-</div>
-<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(long)" class="member-name-link">Vector2i</a><wbr>(long&nbsp;x)</code></div>
 <div class="col-last even-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>long</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 </div>
-<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(long,long)" class="member-name-link">Vector2i</a><wbr>(long&nbsp;x,
- long&nbsp;y)</code></div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(long)" class="member-name-link">Vector2i</a><wbr>(long&nbsp;xy)</code></div>
 <div class="col-last odd-row-color">
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>long</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
+</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(long,long)" class="member-name-link">Vector2i</a><wbr>(long&nbsp;x,
+ long&nbsp;y)</code></div>
+<div class="col-last even-row-color">
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 </div>
 </div>
 </section>
@@ -168,9 +186,664 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
+<div id="method-summary-table">
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab1" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab1', 3)" class="table-tab">Static Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
+<div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Method</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(double)" class="member-name-link">Add</a><wbr>(double&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(double,double)" class="member-name-link">Add</a><wbr>(double&nbsp;x,
+ double&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(float)" class="member-name-link">Add</a><wbr>(float&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(float,float)" class="member-name-link">Add</a><wbr>(float&nbsp;x,
+ float&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(int)" class="member-name-link">Add</a><wbr>(int&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(int,int)" class="member-name-link">Add</a><wbr>(int&nbsp;x,
+ int&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(long)" class="member-name-link">Add</a><wbr>(long&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(long,long)" class="member-name-link">Add</a><wbr>(long&nbsp;x,
+ long&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector2d)" class="member-name-link">Add</a><wbr>(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector2d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector2f)" class="member-name-link">Add</a><wbr>(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector2f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector2i)" class="member-name-link">Add</a><wbr>(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector2i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector2l)" class="member-name-link">Add</a><wbr>(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector2l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector3d)" class="member-name-link">Add</a><wbr>(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector3d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector3f)" class="member-name-link">Add</a><wbr>(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector3f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector3i)" class="member-name-link">Add</a><wbr>(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector3i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector3l)" class="member-name-link">Add</a><wbr>(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector3l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector4d)" class="member-name-link">Add</a><wbr>(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector4d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector4f)" class="member-name-link">Add</a><wbr>(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector4f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector4i)" class="member-name-link">Add</a><wbr>(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector4i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Add(wcl.Vector4l)" class="member-name-link">Add</a><wbr>(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Прибавляет Vector4l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Clear()" class="member-name-link">Clear</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Очищает Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Clone()" class="member-name-link">Clone</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Создаёт копию Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(double)" class="member-name-link">Div</a><wbr>(double&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(double,double)" class="member-name-link">Div</a><wbr>(double&nbsp;x,
+ double&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(float)" class="member-name-link">Div</a><wbr>(float&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(float,float)" class="member-name-link">Div</a><wbr>(float&nbsp;x,
+ float&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(int)" class="member-name-link">Div</a><wbr>(int&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(int,int)" class="member-name-link">Div</a><wbr>(int&nbsp;x,
+ int&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(long)" class="member-name-link">Div</a><wbr>(long&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(long,long)" class="member-name-link">Div</a><wbr>(long&nbsp;x,
+ long&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector2d)" class="member-name-link">Div</a><wbr>(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector2d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector2f)" class="member-name-link">Div</a><wbr>(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector2f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector2i)" class="member-name-link">Div</a><wbr>(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector2i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector2l)" class="member-name-link">Div</a><wbr>(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector2l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector3d)" class="member-name-link">Div</a><wbr>(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector3d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector3f)" class="member-name-link">Div</a><wbr>(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector3f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector3i)" class="member-name-link">Div</a><wbr>(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector3i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector3l)" class="member-name-link">Div</a><wbr>(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector3l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector4d)" class="member-name-link">Div</a><wbr>(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector4d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector4f)" class="member-name-link">Div</a><wbr>(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector4f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector4i)" class="member-name-link">Div</a><wbr>(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector4i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Div(wcl.Vector4l)" class="member-name-link">Div</a><wbr>(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Делит Vector4l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Minus()" class="member-name-link">Minus</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает значения -1, -1</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#MINUS()" class="member-name-link">MINUS</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(double)" class="member-name-link">Mul</a><wbr>(double&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(double,double)" class="member-name-link">Mul</a><wbr>(double&nbsp;x,
+ double&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(float)" class="member-name-link">Mul</a><wbr>(float&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(float,float)" class="member-name-link">Mul</a><wbr>(float&nbsp;x,
+ float&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(int)" class="member-name-link">Mul</a><wbr>(int&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(int,int)" class="member-name-link">Mul</a><wbr>(int&nbsp;x,
+ int&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(long)" class="member-name-link">Mul</a><wbr>(long&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(long,long)" class="member-name-link">Mul</a><wbr>(long&nbsp;x,
+ long&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector2d)" class="member-name-link">Mul</a><wbr>(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector2d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector2f)" class="member-name-link">Mul</a><wbr>(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector2f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector2i)" class="member-name-link">Mul</a><wbr>(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector2i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector2l)" class="member-name-link">Mul</a><wbr>(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector2l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector3d)" class="member-name-link">Mul</a><wbr>(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector3d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector3f)" class="member-name-link">Mul</a><wbr>(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector3f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector3i)" class="member-name-link">Mul</a><wbr>(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector3i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector3l)" class="member-name-link">Mul</a><wbr>(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector3l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector4d)" class="member-name-link">Mul</a><wbr>(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector4d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector4f)" class="member-name-link">Mul</a><wbr>(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector4f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector4i)" class="member-name-link">Mul</a><wbr>(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector4i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Mul(wcl.Vector4l)" class="member-name-link">Mul</a><wbr>(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Умножает Vector4l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#One()" class="member-name-link">One</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает значения 1, 1</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#ONE()" class="member-name-link">ONE</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Plus()" class="member-name-link">Plus</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает значения 1, 1</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#PLUS()" class="member-name-link">PLUS</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(double)" class="member-name-link">Set</a><wbr>(double&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(double,double)" class="member-name-link">Set</a><wbr>(double&nbsp;x,
+ double&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(float)" class="member-name-link">Set</a><wbr>(float&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(float,float)" class="member-name-link">Set</a><wbr>(float&nbsp;x,
+ float&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(int)" class="member-name-link">Set</a><wbr>(int&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(int,int)" class="member-name-link">Set</a><wbr>(int&nbsp;x,
+ int&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(long)" class="member-name-link">Set</a><wbr>(long&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(long,long)" class="member-name-link">Set</a><wbr>(long&nbsp;x,
+ long&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector2d)" class="member-name-link">Set</a><wbr>(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector2d в Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector2f)" class="member-name-link">Set</a><wbr>(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector2f в Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector2i)" class="member-name-link">Set</a><wbr>(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector2i в Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector2l)" class="member-name-link">Set</a><wbr>(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector2l в Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector3d)" class="member-name-link">Set</a><wbr>(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector3d в Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector3f)" class="member-name-link">Set</a><wbr>(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector3f в Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector3i)" class="member-name-link">Set</a><wbr>(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector3i в Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector3l)" class="member-name-link">Set</a><wbr>(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector3l в Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector4d)" class="member-name-link">Set</a><wbr>(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector4d в Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector4f)" class="member-name-link">Set</a><wbr>(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector4f в Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector4i)" class="member-name-link">Set</a><wbr>(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector4i в Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set(wcl.Vector4l)" class="member-name-link">Set</a><wbr>(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Копирует данные из Vector4l в Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set1(double)" class="member-name-link">Set1</a><wbr>(double&nbsp;x)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set1(float)" class="member-name-link">Set1</a><wbr>(float&nbsp;x)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set1(int)" class="member-name-link">Set1</a><wbr>(int&nbsp;x)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set1(long)" class="member-name-link">Set1</a><wbr>(long&nbsp;x)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set2(double)" class="member-name-link">Set2</a><wbr>(double&nbsp;y)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set2(float)" class="member-name-link">Set2</a><wbr>(float&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set2(int)" class="member-name-link">Set2</a><wbr>(int&nbsp;y)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Set2(long)" class="member-name-link">Set2</a><wbr>(long&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetX(double)" class="member-name-link">SetX</a><wbr>(double&nbsp;v1)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetX(float)" class="member-name-link">SetX</a><wbr>(float&nbsp;v1)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetX(int)" class="member-name-link">SetX</a><wbr>(int&nbsp;v1)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetX(long)" class="member-name-link">SetX</a><wbr>(long&nbsp;v1)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные x (0)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetY(double)" class="member-name-link">SetY</a><wbr>(double&nbsp;v2)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetY(float)" class="member-name-link">SetY</a><wbr>(float&nbsp;v2)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetY(int)" class="member-name-link">SetY</a><wbr>(int&nbsp;v2)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#SetY(long)" class="member-name-link">SetY</a><wbr>(long&nbsp;v2)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает данные y (1)</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(double)" class="member-name-link">Sub</a><wbr>(double&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(double,double)" class="member-name-link">Sub</a><wbr>(double&nbsp;x,
+ double&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(float)" class="member-name-link">Sub</a><wbr>(float&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(float,float)" class="member-name-link">Sub</a><wbr>(float&nbsp;x,
+ float&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(int)" class="member-name-link">Sub</a><wbr>(int&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(int,int)" class="member-name-link">Sub</a><wbr>(int&nbsp;x,
+ int&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(long)" class="member-name-link">Sub</a><wbr>(long&nbsp;xy)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(long,long)" class="member-name-link">Sub</a><wbr>(long&nbsp;x,
+ long&nbsp;y)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector2d)" class="member-name-link">Sub</a><wbr>(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector2d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector2f)" class="member-name-link">Sub</a><wbr>(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector2f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector2i)" class="member-name-link">Sub</a><wbr>(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector2i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector2l)" class="member-name-link">Sub</a><wbr>(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector2l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector3d)" class="member-name-link">Sub</a><wbr>(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector3d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector3f)" class="member-name-link">Sub</a><wbr>(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector3f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector3i)" class="member-name-link">Sub</a><wbr>(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector3i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector3l)" class="member-name-link">Sub</a><wbr>(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector3l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector4d)" class="member-name-link">Sub</a><wbr>(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector4d к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector4f)" class="member-name-link">Sub</a><wbr>(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector4f к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector4i)" class="member-name-link">Sub</a><wbr>(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector4i к Vector2i</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Sub(wcl.Vector4l)" class="member-name-link">Sub</a><wbr>(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Вычитает Vector4l к Vector2i</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toString()" class="member-name-link">toString</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#Zero()" class="member-name-link">Zero</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Устанавливает значения 0, 0</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="Vector2i.html" title="class in wcl">Vector2i</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#ZERO()" class="member-name-link">ZERO</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">&nbsp;</div>
+</div>
+</div>
+</div>
 <div class="inherited-list">
 <h3 id="methods-inherited-from-class-java.lang.Object">Methods inherited from class&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></h3>
-<code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)" title="class or interface in java.lang" class="external-link">equals</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#hashCode()" title="class or interface in java.lang" class="external-link">hashCode</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#toString()" title="class or interface in java.lang" class="external-link">toString</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
+<code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)" title="class or interface in java.lang" class="external-link">equals</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#hashCode()" title="class or interface in java.lang" class="external-link">hashCode</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
 </section>
 </li>
 </ul>
@@ -205,13 +878,20 @@ loadScripts(document, 'script');</script>
 <h2>Constructor Details</h2>
 <ul class="member-list">
 <li>
+<section class="detail" id="&lt;init&gt;()">
+<h3>Vector2i</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span>()</div>
+<div class="block">Создаёт Vector2i</div>
+</section>
+</li>
+<li>
 <section class="detail" id="&lt;init&gt;(float)">
 <h3>Vector2i</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(float&nbsp;x)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>float</code></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(float&nbsp;xy)</span></div>
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>x</code> - Первые данные</dd>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
 </dl>
 </section>
 </li>
@@ -220,7 +900,7 @@ loadScripts(document, 'script');</script>
 <h3>Vector2i</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(float&nbsp;x,
  float&nbsp;y)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>float</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>x</code> - Первые данные</dd>
@@ -231,11 +911,11 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="&lt;init&gt;(double)">
 <h3>Vector2i</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(double&nbsp;x)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>double</code></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(double&nbsp;xy)</span></div>
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>x</code> - Первые данные</dd>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
 </dl>
 </section>
 </li>
@@ -244,7 +924,7 @@ loadScripts(document, 'script');</script>
 <h3>Vector2i</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(double&nbsp;x,
  double&nbsp;y)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>double</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>x</code> - Первые данные</dd>
@@ -255,11 +935,11 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="&lt;init&gt;(int)">
 <h3>Vector2i</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(int&nbsp;x)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>int</code></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(int&nbsp;xy)</span></div>
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>x</code> - Первые данные</dd>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
 </dl>
 </section>
 </li>
@@ -268,7 +948,7 @@ loadScripts(document, 'script');</script>
 <h3>Vector2i</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(int&nbsp;x,
  int&nbsp;y)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>int</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>x</code> - Первые данные</dd>
@@ -279,11 +959,11 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="&lt;init&gt;(long)">
 <h3>Vector2i</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(long&nbsp;x)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>1</code> данными типа <code>long</code></div>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(long&nbsp;xy)</span></div>
+<div class="block">Создаёт Vector2i с указанными <code>1</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>x</code> - Первые данные</dd>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
 </dl>
 </section>
 </li>
@@ -292,11 +972,1683 @@ loadScripts(document, 'script');</script>
 <h3>Vector2i</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">Vector2i</span><wbr><span class="parameters">(long&nbsp;x,
  long&nbsp;y)</span></div>
-<div class="block">Создаёт Vector2i с указанными <code>2</code> данными типа <code>long</code></div>
+<div class="block">Создаёт Vector2i с указанными <code>2</code> данными</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>x</code> - Первые данные</dd>
 <dd><code>y</code> - Вторые данные</dd>
+</dl>
+</section>
+</li>
+</ul>
+</section>
+</li>
+<!-- ============ METHOD DETAIL ========== -->
+<li>
+<section class="method-details" id="method-detail">
+<h2>Method Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="SetX(float)">
+<h3>SetX</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetX</span><wbr><span class="parameters">(float&nbsp;v1)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v1</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set1(float)">
+<h3>Set1</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set1</span><wbr><span class="parameters">(float&nbsp;x)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetX(double)">
+<h3>SetX</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetX</span><wbr><span class="parameters">(double&nbsp;v1)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v1</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set1(double)">
+<h3>Set1</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set1</span><wbr><span class="parameters">(double&nbsp;x)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetX(int)">
+<h3>SetX</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetX</span><wbr><span class="parameters">(int&nbsp;v1)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v1</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set1(int)">
+<h3>Set1</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set1</span><wbr><span class="parameters">(int&nbsp;x)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetX(long)">
+<h3>SetX</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetX</span><wbr><span class="parameters">(long&nbsp;v1)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v1</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set1(long)">
+<h3>Set1</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set1</span><wbr><span class="parameters">(long&nbsp;x)</span></div>
+<div class="block">Устанавливает данные x (0)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetY(float)">
+<h3>SetY</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetY</span><wbr><span class="parameters">(float&nbsp;v2)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v2</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set2(float)">
+<h3>Set2</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set2</span><wbr><span class="parameters">(float&nbsp;y)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>y</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetY(double)">
+<h3>SetY</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetY</span><wbr><span class="parameters">(double&nbsp;v2)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v2</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set2(double)">
+<h3>Set2</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set2</span><wbr><span class="parameters">(double&nbsp;y)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>y</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetY(int)">
+<h3>SetY</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetY</span><wbr><span class="parameters">(int&nbsp;v2)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v2</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set2(int)">
+<h3>Set2</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set2</span><wbr><span class="parameters">(int&nbsp;y)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>y</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="SetY(long)">
+<h3>SetY</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">SetY</span><wbr><span class="parameters">(long&nbsp;v2)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v2</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set2(long)">
+<h3>Set2</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set2</span><wbr><span class="parameters">(long&nbsp;y)</span></div>
+<div class="block">Устанавливает данные y (1)</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>y</code> - Данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(float)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(float&nbsp;xy)</span></div>
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(float,float)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(float&nbsp;x,
+ float&nbsp;y)</span></div>
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(double)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(double&nbsp;xy)</span></div>
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(double,double)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(double&nbsp;x,
+ double&nbsp;y)</span></div>
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(int)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(int&nbsp;xy)</span></div>
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(int,int)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(int&nbsp;x,
+ int&nbsp;y)</span></div>
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(long)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(long&nbsp;xy)</span></div>
+<div class="block">Устанавливает Vector2i все <code>1</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, заменяет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(long,long)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(long&nbsp;x,
+ long&nbsp;y)</span></div>
+<div class="block">Устанавливает Vector2i все <code>2</code> данных, и остальные последним данным</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector2f)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector2f в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector3f)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector3f в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector4f)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector4f в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector2d)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector2d в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector3d)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector3d в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector4d)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector4d в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector2i)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector2i в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector3i)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector3i в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector4i)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector4i в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector2l)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector2l в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector3l)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector3l в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Set(wcl.Vector4l)">
+<h3>Set</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Set</span><wbr><span class="parameters">(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</span></div>
+<div class="block">Копирует данные из Vector4l в Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Откуда копировать</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Clear()">
+<h3>Clear</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Clear</span>()</div>
+<div class="block">Очищает Vector2i</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="ZERO()">
+<h3>ZERO</h3>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">ZERO</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Vector2i со значениями 0, 0</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Zero()">
+<h3>Zero</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Zero</span>()</div>
+<div class="block">Устанавливает значения 0, 0</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="ONE()">
+<h3>ONE</h3>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">ONE</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Vector2i со значениями 1, 1</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="One()">
+<h3>One</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">One</span>()</div>
+<div class="block">Устанавливает значения 1, 1</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="PLUS()">
+<h3>PLUS</h3>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">PLUS</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Vector2i со значениями 1, 1</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Plus()">
+<h3>Plus</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Plus</span>()</div>
+<div class="block">Устанавливает значения 1, 1</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="MINUS()">
+<h3>MINUS</h3>
+<div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">MINUS</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Vector2i со значениями -1, -1</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Minus()">
+<h3>Minus</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Minus</span>()</div>
+<div class="block">Устанавливает значения -1, -1</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(float)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(float&nbsp;xy)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, прибавляет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(float,float)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(float&nbsp;x,
+ float&nbsp;y)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector2f)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector2f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector3f)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector3f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector4f)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector4f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(double)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(double&nbsp;xy)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, прибавляет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(double,double)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(double&nbsp;x,
+ double&nbsp;y)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector2d)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector2d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector3d)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector3d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector4d)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector4d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(int)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(int&nbsp;xy)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, прибавляет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(int,int)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(int&nbsp;x,
+ int&nbsp;y)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector2i)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector2i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector3i)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector3i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector4i)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector4i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(long)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(long&nbsp;xy)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, прибавляет оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(long,long)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(long&nbsp;x,
+ long&nbsp;y)</span></div>
+<div class="block">Прибавляет данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector2l)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector2l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector3l)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector3l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Add(wcl.Vector4l)">
+<h3>Add</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Add</span><wbr><span class="parameters">(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</span></div>
+<div class="block">Прибавляет Vector4l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(float)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(float&nbsp;xy)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, умножает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(float,float)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(float&nbsp;x,
+ float&nbsp;y)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector2f)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector2f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector3f)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector3f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector4f)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector4f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(double)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(double&nbsp;xy)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, умножает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(double,double)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(double&nbsp;x,
+ double&nbsp;y)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector2d)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector2d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector3d)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector3d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector4d)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector4d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(int)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(int&nbsp;xy)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, умножает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(int,int)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(int&nbsp;x,
+ int&nbsp;y)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector2i)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector2i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector3i)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector3i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector4i)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector4i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(long)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(long&nbsp;xy)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, умножает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(long,long)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(long&nbsp;x,
+ long&nbsp;y)</span></div>
+<div class="block">Умножает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector2l)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector2l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector3l)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector3l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Mul(wcl.Vector4l)">
+<h3>Mul</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Mul</span><wbr><span class="parameters">(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</span></div>
+<div class="block">Умножает Vector4l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(float)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(float&nbsp;xy)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, вычитает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(float,float)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(float&nbsp;x,
+ float&nbsp;y)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector2f)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector2f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector3f)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector3f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector4f)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector4f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(double)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(double&nbsp;xy)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, вычитает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(double,double)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(double&nbsp;x,
+ double&nbsp;y)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector2d)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector2d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector3d)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector3d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector4d)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector4d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(int)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(int&nbsp;xy)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, вычитает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(int,int)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(int&nbsp;x,
+ int&nbsp;y)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector2i)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector2i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector3i)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector3i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector4i)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector4i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(long)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(long&nbsp;xy)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, вычитает оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(long,long)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(long&nbsp;x,
+ long&nbsp;y)</span></div>
+<div class="block">Вычитает данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector2l)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector2l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector3l)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector3l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Sub(wcl.Vector4l)">
+<h3>Sub</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Sub</span><wbr><span class="parameters">(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</span></div>
+<div class="block">Вычитает Vector4l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(float)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(float&nbsp;xy)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, делит оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(float,float)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(float&nbsp;x,
+ float&nbsp;y)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector2f)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector2f.html" title="class in wcl">Vector2f</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector2f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector3f)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector3f.html" title="class in wcl">Vector3f</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector3f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector4f)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector4f.html" title="class in wcl">Vector4f</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector4f к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(double)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(double&nbsp;xy)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, делит оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(double,double)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(double&nbsp;x,
+ double&nbsp;y)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector2d)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector2d.html" title="class in wcl">Vector2d</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector2d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector3d)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector3d.html" title="class in wcl">Vector3d</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector3d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector4d)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector4d.html" title="class in wcl">Vector4d</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector4d к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(int)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(int&nbsp;xy)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, делит оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(int,int)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(int&nbsp;x,
+ int&nbsp;y)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector2i)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector2i.html" title="class in wcl">Vector2i</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector2i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector3i)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector3i.html" title="class in wcl">Vector3i</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector3i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector4i)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector4i.html" title="class in wcl">Vector4i</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector4i к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(long)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(long&nbsp;xy)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>xy</code> - Первые данные, делит оставшиеся</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(long,long)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(long&nbsp;x,
+ long&nbsp;y)</span></div>
+<div class="block">Делит данные внутри Vector2i на указанные</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>x</code> - Первые данные</dd>
+<dd><code>y</code> - Вторые данные</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector2l)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector2l.html" title="class in wcl">Vector2l</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector2l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector3l)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector3l.html" title="class in wcl">Vector3l</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector3l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Div(wcl.Vector4l)">
+<h3>Div</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Div</span><wbr><span class="parameters">(<a href="Vector4l.html" title="class in wcl">Vector4l</a>&nbsp;v)</span></div>
+<div class="block">Делит Vector4l к Vector2i</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>v</code> - Вектор</dd>
+<dt>Returns:</dt>
+<dd>Результат</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="Clone()">
+<h3>Clone</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Vector2i.html" title="class in wcl">Vector2i</a></span>&nbsp;<span class="element-name">Clone</span>()</div>
+<div class="block">Создаёт копию Vector2i</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Копия</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="toString()">
+<h3>toString</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">toString</span>()</div>
+<dl class="notes">
+<dt>Overrides:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html#toString()" title="class or interface in java.lang" class="external-link">toString</a></code>&nbsp;in class&nbsp;<code><a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></code></dd>
 </dl>
 </section>
 </li>

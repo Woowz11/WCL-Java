@@ -19,7 +19,6 @@
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4i.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4i.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/Vector4l.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/Vector4l.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/wcl/WCL.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/WCL.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/wcl/test/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/wcl/test/Test.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -99,7 +98,7 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.Test">
+  <component name="RunManager" selected="Gradle.WCL-Java [javadoc]">
     <configuration name="Test" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="wcl.test.Test" />
       <module name="JCL.main" />
@@ -160,7 +159,7 @@
       <updated>1745346531940</updated>
       <workItem from="1745346532948" duration="826000" />
       <workItem from="1745348625087" duration="5707000" />
-      <workItem from="1745402524399" duration="2970000" />
+      <workItem from="1745402524399" duration="5597000" />
     </task>
     <servers />
   </component>
