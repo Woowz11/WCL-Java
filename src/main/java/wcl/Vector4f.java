@@ -455,73 +455,73 @@ public class Vector4f extends Vector {
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector2f v){ Set(v.x, v.y, this.z, this.w); return this; }
+	public Vector4f Set(Vector2f v){ return Set(v.x, v.y, this.z, this.w);  }
 	/**
 	 * Копирует данные из Vector3f в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector3f v){ Set(v.x, v.y, v.z, this.w); return this; }
+	public Vector4f Set(Vector3f v){ return Set(v.x, v.y, v.z, this.w);  }
 	/**
 	 * Копирует данные из Vector4f в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector4f v){ Set(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Set(Vector4f v){ return Set(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Копирует данные из Vector2d в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector2d v){ Set((float)v.x, (float)v.y, this.z, this.w); return this; }
+	public Vector4f Set(Vector2d v){ return Set((float)v.x, (float)v.y, this.z, this.w);  }
 	/**
 	 * Копирует данные из Vector3d в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector3d v){ Set((float)v.x, (float)v.y, (float)v.z, this.w); return this; }
+	public Vector4f Set(Vector3d v){ return Set((float)v.x, (float)v.y, (float)v.z, this.w);  }
 	/**
 	 * Копирует данные из Vector4d в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector4d v){ Set((float)v.x, (float)v.y, (float)v.z, (float)v.w); return this; }
+	public Vector4f Set(Vector4d v){ return Set((float)v.x, (float)v.y, (float)v.z, (float)v.w);  }
 	/**
 	 * Копирует данные из Vector2i в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector2i v){ Set((float)v.x, (float)v.y, this.z, this.w); return this; }
+	public Vector4f Set(Vector2i v){ return Set((float)v.x, (float)v.y, this.z, this.w);  }
 	/**
 	 * Копирует данные из Vector3i в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector3i v){ Set((float)v.x, (float)v.y, (float)v.z, this.w); return this; }
+	public Vector4f Set(Vector3i v){ return Set((float)v.x, (float)v.y, (float)v.z, this.w);  }
 	/**
 	 * Копирует данные из Vector4i в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector4i v){ Set((float)v.x, (float)v.y, (float)v.z, (float)v.w); return this; }
+	public Vector4f Set(Vector4i v){ return Set((float)v.x, (float)v.y, (float)v.z, (float)v.w);  }
 	/**
 	 * Копирует данные из Vector2l в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector2l v){ Set((float)v.x, (float)v.y, this.z, this.w); return this; }
+	public Vector4f Set(Vector2l v){ return Set((float)v.x, (float)v.y, this.z, this.w);  }
 	/**
 	 * Копирует данные из Vector3l в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector3l v){ Set((float)v.x, (float)v.y, (float)v.z, this.w); return this; }
+	public Vector4f Set(Vector3l v){ return Set((float)v.x, (float)v.y, (float)v.z, this.w);  }
 	/**
 	 * Копирует данные из Vector4l в Vector4f
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector4f Set(Vector4l v){ Set((float)v.x, (float)v.y, (float)v.z, (float)v.w); return this; }
+	public Vector4f Set(Vector4l v){ return Set((float)v.x, (float)v.y, (float)v.z, (float)v.w);  }
 
 	/**
 	 * Получает данные x (1)
@@ -570,7 +570,7 @@ public class Vector4f extends Vector {
 	 * Очищает Vector4f
 	 * @return Результат
 	 */
-	public Vector4f Clear(){ Set(0, 0, 0, 0); return this; }
+	public Vector4f Clear(){ return Set(0, 0, 0, 0); }
 
 	/* Константы */
 
@@ -583,7 +583,7 @@ public class Vector4f extends Vector {
 	 * Устанавливает значения 0, 0, 0, 0
 	 * @return Результат
 	 */
-	public Vector4f Zero(){ Set(0, 0, 0, 0); return this; }
+	public Vector4f Zero(){ return Set(0, 0, 0, 0); }
 	/**
 	 * Создаёт Vector4f со значениями 1, 1, 1, 1
 	 * @return Vector4f со значениями 1, 1, 1, 1
@@ -593,7 +593,7 @@ public class Vector4f extends Vector {
 	 * Устанавливает значения 1, 1, 1, 1
 	 * @return Результат
 	 */
-	public Vector4f One(){ Set(1, 1, 1, 1); return this; }
+	public Vector4f One(){ return Set(1, 1, 1, 1); }
 	/**
 	 * Создаёт Vector4f со значениями 1, 1, 1, 1
 	 * @return Vector4f со значениями 1, 1, 1, 1
@@ -603,7 +603,7 @@ public class Vector4f extends Vector {
 	 * Устанавливает значения 1, 1, 1, 1
 	 * @return Результат
 	 */
-	public Vector4f Plus(){ Set(1, 1, 1, 1); return this; }
+	public Vector4f Plus(){ return Set(1, 1, 1, 1); }
 	/**
 	 * Создаёт Vector4f со значениями -1, -1, -1, -1
 	 * @return Vector4f со значениями -1, -1, -1, -1
@@ -613,7 +613,7 @@ public class Vector4f extends Vector {
 	 * Устанавливает значения -1, -1, -1, -1
 	 * @return Результат
 	 */
-	public Vector4f Minus(){ Set(-1, -1, -1, -1); return this; }
+	public Vector4f Minus(){ return Set(-1, -1, -1, -1); }
 
 	/* Математика */
 
@@ -700,19 +700,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector2f v){ Add(v.x, v.y, 0, 0); return this; }
+	public Vector4f Add(Vector2f v){ return Add(v.x, v.y, 0, 0);  }
 	/**
 	 * Прибавляет Vector3f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector3f v){ Add(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Add(Vector3f v){ return Add(v.x, v.y, v.z, 0);  }
 	/**
 	 * Прибавляет Vector4f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector4f v){ Add(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Add(Vector4f v){ return Add(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Прибавляет данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, прибавляет оставшиеся
@@ -796,19 +796,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector2d v){ Add(v.x, v.y, 0, 0); return this; }
+	public Vector4f Add(Vector2d v){ return Add(v.x, v.y, 0, 0);  }
 	/**
 	 * Прибавляет Vector3d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector3d v){ Add(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Add(Vector3d v){ return Add(v.x, v.y, v.z, 0);  }
 	/**
 	 * Прибавляет Vector4d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector4d v){ Add(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Add(Vector4d v){ return Add(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Прибавляет данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, прибавляет оставшиеся
@@ -892,19 +892,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector2i v){ Add(v.x, v.y, 0, 0); return this; }
+	public Vector4f Add(Vector2i v){ return Add(v.x, v.y, 0, 0);  }
 	/**
 	 * Прибавляет Vector3i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector3i v){ Add(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Add(Vector3i v){ return Add(v.x, v.y, v.z, 0);  }
 	/**
 	 * Прибавляет Vector4i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector4i v){ Add(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Add(Vector4i v){ return Add(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Прибавляет данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, прибавляет оставшиеся
@@ -988,19 +988,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector2l v){ Add(v.x, v.y, 0, 0); return this; }
+	public Vector4f Add(Vector2l v){ return Add(v.x, v.y, 0, 0);  }
 	/**
 	 * Прибавляет Vector3l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector3l v){ Add(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Add(Vector3l v){ return Add(v.x, v.y, v.z, 0);  }
 	/**
 	 * Прибавляет Vector4l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Add(Vector4l v){ Add(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Add(Vector4l v){ return Add(v.x, v.y, v.z, v.w);  }
 
 	/**
 	 * Умножает данные внутри Vector4f на указанные
@@ -1085,19 +1085,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector2f v){ Mul(v.x, v.y, 1, 1); return this; }
+	public Vector4f Mul(Vector2f v){ return Mul(v.x, v.y, 1, 1);  }
 	/**
 	 * Умножает Vector3f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector3f v){ Mul(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Mul(Vector3f v){ return Mul(v.x, v.y, v.z, 1);  }
 	/**
 	 * Умножает Vector4f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector4f v){ Mul(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Mul(Vector4f v){ return Mul(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Умножает данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, умножает оставшиеся
@@ -1181,19 +1181,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector2d v){ Mul(v.x, v.y, 1, 1); return this; }
+	public Vector4f Mul(Vector2d v){ return Mul(v.x, v.y, 1, 1);  }
 	/**
 	 * Умножает Vector3d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector3d v){ Mul(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Mul(Vector3d v){ return Mul(v.x, v.y, v.z, 1);  }
 	/**
 	 * Умножает Vector4d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector4d v){ Mul(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Mul(Vector4d v){ return Mul(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Умножает данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, умножает оставшиеся
@@ -1277,19 +1277,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector2i v){ Mul(v.x, v.y, 1, 1); return this; }
+	public Vector4f Mul(Vector2i v){ return Mul(v.x, v.y, 1, 1);  }
 	/**
 	 * Умножает Vector3i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector3i v){ Mul(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Mul(Vector3i v){ return Mul(v.x, v.y, v.z, 1);  }
 	/**
 	 * Умножает Vector4i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector4i v){ Mul(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Mul(Vector4i v){ return Mul(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Умножает данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, умножает оставшиеся
@@ -1373,19 +1373,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector2l v){ Mul(v.x, v.y, 1, 1); return this; }
+	public Vector4f Mul(Vector2l v){ return Mul(v.x, v.y, 1, 1);  }
 	/**
 	 * Умножает Vector3l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector3l v){ Mul(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Mul(Vector3l v){ return Mul(v.x, v.y, v.z, 1);  }
 	/**
 	 * Умножает Vector4l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Mul(Vector4l v){ Mul(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Mul(Vector4l v){ return Mul(v.x, v.y, v.z, v.w);  }
 
 	/**
 	 * Вычитает данные внутри Vector4f на указанные
@@ -1470,19 +1470,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector2f v){ Sub(v.x, v.y, 0, 0); return this; }
+	public Vector4f Sub(Vector2f v){ return Sub(v.x, v.y, 0, 0);  }
 	/**
 	 * Вычитает Vector3f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector3f v){ Sub(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Sub(Vector3f v){ return Sub(v.x, v.y, v.z, 0);  }
 	/**
 	 * Вычитает Vector4f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector4f v){ Sub(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Sub(Vector4f v){ return Sub(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Вычитает данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, вычитает оставшиеся
@@ -1566,19 +1566,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector2d v){ Sub(v.x, v.y, 0, 0); return this; }
+	public Vector4f Sub(Vector2d v){ return Sub(v.x, v.y, 0, 0);  }
 	/**
 	 * Вычитает Vector3d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector3d v){ Sub(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Sub(Vector3d v){ return Sub(v.x, v.y, v.z, 0);  }
 	/**
 	 * Вычитает Vector4d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector4d v){ Sub(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Sub(Vector4d v){ return Sub(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Вычитает данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, вычитает оставшиеся
@@ -1662,19 +1662,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector2i v){ Sub(v.x, v.y, 0, 0); return this; }
+	public Vector4f Sub(Vector2i v){ return Sub(v.x, v.y, 0, 0);  }
 	/**
 	 * Вычитает Vector3i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector3i v){ Sub(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Sub(Vector3i v){ return Sub(v.x, v.y, v.z, 0);  }
 	/**
 	 * Вычитает Vector4i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector4i v){ Sub(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Sub(Vector4i v){ return Sub(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Вычитает данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, вычитает оставшиеся
@@ -1758,19 +1758,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector2l v){ Sub(v.x, v.y, 0, 0); return this; }
+	public Vector4f Sub(Vector2l v){ return Sub(v.x, v.y, 0, 0);  }
 	/**
 	 * Вычитает Vector3l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector3l v){ Sub(v.x, v.y, v.z, 0); return this; }
+	public Vector4f Sub(Vector3l v){ return Sub(v.x, v.y, v.z, 0);  }
 	/**
 	 * Вычитает Vector4l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Sub(Vector4l v){ Sub(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Sub(Vector4l v){ return Sub(v.x, v.y, v.z, v.w);  }
 
 	/**
 	 * Делит данные внутри Vector4f на указанные
@@ -1855,19 +1855,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector2f v){ Div(v.x, v.y, 1, 1); return this; }
+	public Vector4f Div(Vector2f v){ return Div(v.x, v.y, 1, 1);  }
 	/**
 	 * Делит Vector3f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector3f v){ Div(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Div(Vector3f v){ return Div(v.x, v.y, v.z, 1);  }
 	/**
 	 * Делит Vector4f к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector4f v){ Div(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Div(Vector4f v){ return Div(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Делит данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, делит оставшиеся
@@ -1951,19 +1951,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector2d v){ Div(v.x, v.y, 1, 1); return this; }
+	public Vector4f Div(Vector2d v){ return Div(v.x, v.y, 1, 1);  }
 	/**
 	 * Делит Vector3d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector3d v){ Div(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Div(Vector3d v){ return Div(v.x, v.y, v.z, 1);  }
 	/**
 	 * Делит Vector4d к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector4d v){ Div(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Div(Vector4d v){ return Div(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Делит данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, делит оставшиеся
@@ -2047,19 +2047,19 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector2i v){ Div(v.x, v.y, 1, 1); return this; }
+	public Vector4f Div(Vector2i v){ return Div(v.x, v.y, 1, 1);  }
 	/**
 	 * Делит Vector3i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector3i v){ Div(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Div(Vector3i v){ return Div(v.x, v.y, v.z, 1);  }
 	/**
 	 * Делит Vector4i к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector4i v){ Div(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Div(Vector4i v){ return Div(v.x, v.y, v.z, v.w);  }
 	/**
 	 * Делит данные внутри Vector4f на указанные
 	 * @param xyzw Первые данные, делит оставшиеся
@@ -2143,22 +2143,142 @@ public class Vector4f extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector2l v){ Div(v.x, v.y, 1, 1); return this; }
+	public Vector4f Div(Vector2l v){ return Div(v.x, v.y, 1, 1);  }
 	/**
 	 * Делит Vector3l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector3l v){ Div(v.x, v.y, v.z, 1); return this; }
+	public Vector4f Div(Vector3l v){ return Div(v.x, v.y, v.z, 1);  }
 	/**
 	 * Делит Vector4l к Vector4f
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector4f Div(Vector4l v){ Div(v.x, v.y, v.z, v.w); return this; }
+	public Vector4f Div(Vector4l v){ return Div(v.x, v.y, v.z, v.w);  }
 
 	/* Сложная математика */
 
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Max(float x, float y, float z, float w){ return Set(Math.max(this.x, x), Math.max(this.y, y), Math.max(this.z, z), Math.max(this.w, w)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Max(Vector4f v){ return Max(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Min(float x, float y, float z, float w){ return Set(Math.min(this.x, x), Math.min(this.y, y), Math.min(this.z, z), Math.min(this.w, w)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Min(Vector4f v){ return Min(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Max(double x, double y, double z, double w){ return Set(Math.max(this.x, x), Math.max(this.y, y), Math.max(this.z, z), Math.max(this.w, w)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Max(Vector4d v){ return Max(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Min(double x, double y, double z, double w){ return Set(Math.min(this.x, x), Math.min(this.y, y), Math.min(this.z, z), Math.min(this.w, w)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Min(Vector4d v){ return Min(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Max(int x, int y, int z, int w){ return Set(Math.max(this.x, x), Math.max(this.y, y), Math.max(this.z, z), Math.max(this.w, w)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Max(Vector4i v){ return Max(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Min(int x, int y, int z, int w){ return Set(Math.min(this.x, x), Math.min(this.y, y), Math.min(this.z, z), Math.min(this.w, w)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Min(Vector4i v){ return Min(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Max(long x, long y, long z, long w){ return Set(Math.max(this.x, x), Math.max(this.y, y), Math.max(this.z, z), Math.max(this.w, w)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Max(Vector4l v){ return Max(v.x, v.y, v.z, v.w); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @param z Третьи данные
+	 * @param w Четвёртые данные
+	 * @return Результат
+	 */
+	public Vector4f Min(long x, long y, long z, long w){ return Set(Math.min(this.x, x), Math.min(this.y, y), Math.min(this.z, z), Math.min(this.w, w)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector4f Min(Vector4l v){ return Min(v.x, v.y, v.z, v.w); }
 	/**
 	 * Вычисляет скалярное произведение
 	 * @param x Первые данные
@@ -2170,7 +2290,7 @@ public class Vector4f extends Vector {
 	public float Dot(float x, float y, float z, float w){ return this.x * x + this.y * y + this.z * z + this.w * w; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector4f
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public float Dot(Vector4f v){ return Dot(v.x, v.y, v.z, v.w); }
@@ -2185,7 +2305,7 @@ public class Vector4f extends Vector {
 	public float Dot(double x, double y, double z, double w){ return this.x * (float)x + this.y * (float)y + this.z * (float)z + this.w * (float)w; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector4d
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public float Dot(Vector4d v){ return Dot(v.x, v.y, v.z, v.w); }
@@ -2200,7 +2320,7 @@ public class Vector4f extends Vector {
 	public float Dot(int x, int y, int z, int w){ return this.x * (float)x + this.y * (float)y + this.z * (float)z + this.w * (float)w; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector4i
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public float Dot(Vector4i v){ return Dot(v.x, v.y, v.z, v.w); }
@@ -2215,7 +2335,7 @@ public class Vector4f extends Vector {
 	public float Dot(long x, long y, long z, long w){ return this.x * (float)x + this.y * (float)y + this.z * (float)z + this.w * (float)w; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector4l
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public float Dot(Vector4l v){ return Dot(v.x, v.y, v.z, v.w); }
@@ -2299,7 +2419,14 @@ public class Vector4f extends Vector {
 	 * @param v Другой вектор
 	 * @return Результат
 	 */
-	public Vector4f Poject(Vector4f v){ double dot = Dot(v); double lenSq = v.Dot(v); return Set(v.Clone().Mul(dot / lenSq)); }
+	public Vector4f Project(Vector4f v){ double dot = Dot(v); double lenSq = v.Dot(v); return Set(v.Clone().Mul(dot / lenSq)); }
+
+	/**
+	 * Отражает вектор относительно нормали
+	 * @param normal Нормаль
+	 * @return Результат
+	 */
+	public Vector4f Reflect(Vector4f normal){ return Sub(normal.Clone().Mul(2 * Dot(normal))); }
 
 	/* Остальное */
 

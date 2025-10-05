@@ -6,7 +6,7 @@ import java.util.Map;
 /* Для большей информации: https://github.com/Woowz11/WCL-Java */
 
 /**
- * Класс содержит сгенерированную и другую информацию об WCL 3
+ * Класс содержит сгенерированную и другую информацию об WCL 4
  */
 public class WCL {
 	private WCL(){}
@@ -16,7 +16,7 @@ public class WCL {
 	/**
 	 * Версия WCL
 	 */
-	public static final int Version = 3;
+	public static final int Version = 4;
 
 
 	/* ===================================================== */

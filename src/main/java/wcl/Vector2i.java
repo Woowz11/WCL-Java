@@ -227,73 +227,73 @@ public class Vector2i extends Vector {
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector2f v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector2f v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector3f в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector3f v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector3f v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector4f в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector4f v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector4f v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector2d в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector2d v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector2d v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector3d в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector3d v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector3d v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector4d в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector4d v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector4d v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector2i в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector2i v){ Set(v.x, v.y); return this; }
+	public Vector2i Set(Vector2i v){ return Set(v.x, v.y);  }
 	/**
 	 * Копирует данные из Vector3i в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector3i v){ Set(v.x, v.y); return this; }
+	public Vector2i Set(Vector3i v){ return Set(v.x, v.y);  }
 	/**
 	 * Копирует данные из Vector4i в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector4i v){ Set(v.x, v.y); return this; }
+	public Vector2i Set(Vector4i v){ return Set(v.x, v.y);  }
 	/**
 	 * Копирует данные из Vector2l в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector2l v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector2l v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector3l в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector3l v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector3l v){ return Set((int)v.x, (int)v.y);  }
 	/**
 	 * Копирует данные из Vector4l в Vector2i
 	 * @param v Откуда копировать
 	 * @return Результат
 	 */
-	public Vector2i Set(Vector4l v){ Set((int)v.x, (int)v.y); return this; }
+	public Vector2i Set(Vector4l v){ return Set((int)v.x, (int)v.y);  }
 
 	/**
 	 * Получает данные x (1)
@@ -322,7 +322,7 @@ public class Vector2i extends Vector {
 	 * Очищает Vector2i
 	 * @return Результат
 	 */
-	public Vector2i Clear(){ Set(0, 0); return this; }
+	public Vector2i Clear(){ return Set(0, 0); }
 
 	/* Константы */
 
@@ -335,7 +335,7 @@ public class Vector2i extends Vector {
 	 * Устанавливает значения 0, 0
 	 * @return Результат
 	 */
-	public Vector2i Zero(){ Set(0, 0); return this; }
+	public Vector2i Zero(){ return Set(0, 0); }
 	/**
 	 * Создаёт Vector2i со значениями 1, 1
 	 * @return Vector2i со значениями 1, 1
@@ -345,7 +345,7 @@ public class Vector2i extends Vector {
 	 * Устанавливает значения 1, 1
 	 * @return Результат
 	 */
-	public Vector2i One(){ Set(1, 1); return this; }
+	public Vector2i One(){ return Set(1, 1); }
 	/**
 	 * Создаёт Vector2i со значениями 1, 1
 	 * @return Vector2i со значениями 1, 1
@@ -355,7 +355,7 @@ public class Vector2i extends Vector {
 	 * Устанавливает значения 1, 1
 	 * @return Результат
 	 */
-	public Vector2i Plus(){ Set(1, 1); return this; }
+	public Vector2i Plus(){ return Set(1, 1); }
 	/**
 	 * Создаёт Vector2i со значениями -1, -1
 	 * @return Vector2i со значениями -1, -1
@@ -365,7 +365,7 @@ public class Vector2i extends Vector {
 	 * Устанавливает значения -1, -1
 	 * @return Результат
 	 */
-	public Vector2i Minus(){ Set(-1, -1); return this; }
+	public Vector2i Minus(){ return Set(-1, -1); }
 
 	/* Математика */
 
@@ -411,19 +411,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector2f v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector2f v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector3f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector3f v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector3f v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector4f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector4f v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector4f v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет данные внутри Vector2i на указанные
 	 * @param xy Первые данные, прибавляет оставшиеся
@@ -466,19 +466,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector2d v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector2d v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector3d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector3d v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector3d v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector4d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector4d v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector4d v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет данные внутри Vector2i на указанные
 	 * @param xy Первые данные, прибавляет оставшиеся
@@ -521,19 +521,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector2i v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector2i v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector3i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector3i v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector3i v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector4i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector4i v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector4i v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет данные внутри Vector2i на указанные
 	 * @param xy Первые данные, прибавляет оставшиеся
@@ -576,19 +576,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector2l v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector2l v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector3l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector3l v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector3l v){ return Add(v.x, v.y);  }
 	/**
 	 * Прибавляет Vector4l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Add(Vector4l v){ Add(v.x, v.y); return this; }
+	public Vector2i Add(Vector4l v){ return Add(v.x, v.y);  }
 
 	/**
 	 * Умножает данные внутри Vector2i на указанные
@@ -632,19 +632,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector2f v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector2f v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector3f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector3f v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector3f v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector4f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector4f v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector4f v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает данные внутри Vector2i на указанные
 	 * @param xy Первые данные, умножает оставшиеся
@@ -687,19 +687,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector2d v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector2d v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector3d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector3d v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector3d v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector4d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector4d v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector4d v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает данные внутри Vector2i на указанные
 	 * @param xy Первые данные, умножает оставшиеся
@@ -742,19 +742,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector2i v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector2i v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector3i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector3i v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector3i v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector4i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector4i v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector4i v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает данные внутри Vector2i на указанные
 	 * @param xy Первые данные, умножает оставшиеся
@@ -797,19 +797,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector2l v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector2l v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector3l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector3l v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector3l v){ return Mul(v.x, v.y);  }
 	/**
 	 * Умножает Vector4l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Mul(Vector4l v){ Mul(v.x, v.y); return this; }
+	public Vector2i Mul(Vector4l v){ return Mul(v.x, v.y);  }
 
 	/**
 	 * Вычитает данные внутри Vector2i на указанные
@@ -853,19 +853,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector2f v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector2f v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector3f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector3f v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector3f v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector4f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector4f v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector4f v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает данные внутри Vector2i на указанные
 	 * @param xy Первые данные, вычитает оставшиеся
@@ -908,19 +908,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector2d v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector2d v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector3d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector3d v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector3d v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector4d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector4d v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector4d v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает данные внутри Vector2i на указанные
 	 * @param xy Первые данные, вычитает оставшиеся
@@ -963,19 +963,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector2i v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector2i v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector3i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector3i v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector3i v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector4i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector4i v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector4i v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает данные внутри Vector2i на указанные
 	 * @param xy Первые данные, вычитает оставшиеся
@@ -1018,19 +1018,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector2l v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector2l v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector3l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector3l v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector3l v){ return Sub(v.x, v.y);  }
 	/**
 	 * Вычитает Vector4l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Sub(Vector4l v){ Sub(v.x, v.y); return this; }
+	public Vector2i Sub(Vector4l v){ return Sub(v.x, v.y);  }
 
 	/**
 	 * Делит данные внутри Vector2i на указанные
@@ -1074,19 +1074,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector2f v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector2f v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector3f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector3f v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector3f v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector4f к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector4f v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector4f v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит данные внутри Vector2i на указанные
 	 * @param xy Первые данные, делит оставшиеся
@@ -1129,19 +1129,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector2d v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector2d v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector3d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector3d v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector3d v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector4d к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector4d v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector4d v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит данные внутри Vector2i на указанные
 	 * @param xy Первые данные, делит оставшиеся
@@ -1184,19 +1184,19 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector2i v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector2i v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector3i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector3i v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector3i v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector4i к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector4i v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector4i v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит данные внутри Vector2i на указанные
 	 * @param xy Первые данные, делит оставшиеся
@@ -1239,22 +1239,126 @@ public class Vector2i extends Vector {
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector2l v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector2l v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector3l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector3l v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector3l v){ return Div(v.x, v.y);  }
 	/**
 	 * Делит Vector4l к Vector2i
 	 * @param v Вектор
 	 * @return Результат
 	 */
-	public Vector2i Div(Vector4l v){ Div(v.x, v.y); return this; }
+	public Vector2i Div(Vector4l v){ return Div(v.x, v.y);  }
 
 	/* Сложная математика */
 
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Max(float x, float y){ return Set(Math.max(this.x, x), Math.max(this.y, y)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Max(Vector2f v){ return Max(v.x, v.y); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Min(float x, float y){ return Set(Math.min(this.x, x), Math.min(this.y, y)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Min(Vector2f v){ return Min(v.x, v.y); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Max(double x, double y){ return Set(Math.max(this.x, x), Math.max(this.y, y)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Max(Vector2d v){ return Max(v.x, v.y); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Min(double x, double y){ return Set(Math.min(this.x, x), Math.min(this.y, y)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Min(Vector2d v){ return Min(v.x, v.y); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Max(int x, int y){ return Set(Math.max(this.x, x), Math.max(this.y, y)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Max(Vector2i v){ return Max(v.x, v.y); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Min(int x, int y){ return Set(Math.min(this.x, x), Math.min(this.y, y)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Min(Vector2i v){ return Min(v.x, v.y); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Max(long x, long y){ return Set(Math.max(this.x, x), Math.max(this.y, y)); }
+	/**
+	 * Берёт максимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Max(Vector2l v){ return Max(v.x, v.y); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param x Первые данные
+	 * @param y Вторые данные
+	 * @return Результат
+	 */
+	public Vector2i Min(long x, long y){ return Set(Math.min(this.x, x), Math.min(this.y, y)); }
+	/**
+	 * Берёт минимальные данные из двух векторов
+	 * @param v Вектор
+	 * @return Результат
+	 */
+	public Vector2i Min(Vector2l v){ return Min(v.x, v.y); }
 	/**
 	 * Вычисляет скалярное произведение
 	 * @param x Первые данные
@@ -1264,7 +1368,7 @@ public class Vector2i extends Vector {
 	public int Dot(float x, float y){ return this.x * (int)x + this.y * (int)y; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector2f
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public int Dot(Vector2f v){ return Dot(v.x, v.y); }
@@ -1277,7 +1381,7 @@ public class Vector2i extends Vector {
 	public int Dot(double x, double y){ return this.x * (int)x + this.y * (int)y; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector2d
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public int Dot(Vector2d v){ return Dot(v.x, v.y); }
@@ -1290,7 +1394,7 @@ public class Vector2i extends Vector {
 	public int Dot(int x, int y){ return this.x * x + this.y * y; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector2i
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public int Dot(Vector2i v){ return Dot(v.x, v.y); }
@@ -1303,7 +1407,7 @@ public class Vector2i extends Vector {
 	public int Dot(long x, long y){ return this.x * (int)x + this.y * (int)y; }
 	/**
 	 * Вычисляет скалярное произведение
-	 * @param v Vector2l
+	 * @param v Вектор
 	 * @return Скалярное произведение
 	 */
 	public int Dot(Vector2l v){ return Dot(v.x, v.y); }
@@ -1387,7 +1491,14 @@ public class Vector2i extends Vector {
 	 * @param v Другой вектор
 	 * @return Результат
 	 */
-	public Vector2i Poject(Vector2i v){ double dot = Dot(v); double lenSq = v.Dot(v); return Set(v.Clone().Mul(dot / lenSq)); }
+	public Vector2i Project(Vector2i v){ double dot = Dot(v); double lenSq = v.Dot(v); return Set(v.Clone().Mul(dot / lenSq)); }
+
+	/**
+	 * Отражает вектор относительно нормали
+	 * @param normal Нормаль
+	 * @return Результат
+	 */
+	public Vector2i Reflect(Vector2i normal){ return Sub(normal.Clone().Mul(2 * Dot(normal))); }
 
 	/* Остальное */
 
